@@ -29,7 +29,7 @@ export function Gate({ children }: { children: React.ReactNode }) {
     <div className="gate">
       <form onSubmit={submit}>
         <Logo height={38} />
-        <h2>Rate &amp; Free-Time Portal</h2>
+        <h2>Freight Rate Portal</h2>
         <p>Enter the access code to continue.</p>
         <input
           autoFocus

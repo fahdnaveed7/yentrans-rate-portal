@@ -1,17 +1,14 @@
 import { useMemo, useState } from "react";
-import type { FreeTime, Port, Rate } from "../lib/types";
-import {
-  containerLabel,
-  formatDate,
-  formatMoney,
-  freeTimeDays,
-  matchFreeTime,
-  validityStatus,
-} from "../lib/helpers";
+import type { Port, Rate } from "../lib/types";
+import { containerLabel, formatDate, formatMoney, validityStatus } from "../lib/helpers";
 
 type SortKey = "rate" | "pod" | "carrier";
 
-export function RatesView({ rates, freeTime }: { rates: Rate[]; freeTime: FreeTime[] }) {
+function addTotal(r: Rate): number {
+  return (r.additionals ?? []).reduce((s, a) => s + a.amount, 0);
+}
+
+export function RatesView({ rates }: { rates: Rate[] }) {
   const [podId, setPodId] = useState("all");
   const [region, setRegion] = useState("all");
   const [carrier, setCarrier] = useState("all");
@@ -77,10 +74,10 @@ export function RatesView({ rates, freeTime }: { rates: Rate[]; freeTime: FreeTi
       />
 
       {focusPod ? (
-        <PodFocus pod={focusPod} rates={base} freeTime={freeTime} onClear={() => setPodId("all")} />
+        <PodFocus pod={focusPod} rates={base} onClear={() => setPodId("all")} />
       ) : (
         <BrowseTable
-          rows={base} freeTime={freeTime}
+          rows={base}
           sort={sort} asc={asc}
           onSort={(k) => (sort === k ? setAsc((v) => !v) : (setSort(k), setAsc(true)))}
           onPick={(id) => setPodId(id)}
@@ -139,7 +136,7 @@ function Filters(p: {
 }
 
 /* ---------------- POD focus: lines compared for one destination ---------------- */
-function PodFocus({ pod, rates, freeTime, onClear }: { pod: Port; rates: Rate[]; freeTime: FreeTime[]; onClear: () => void }) {
+function PodFocus({ pod, rates, onClear }: { pod: Port; rates: Rate[]; onClear: () => void }) {
   const byCarrier = useMemo(() => {
     const g = new Map<string, Rate[]>();
     rates.forEach((r) => {
@@ -161,7 +158,7 @@ function PodFocus({ pod, rates, freeTime, onClear }: { pod: Port; rates: Rate[];
         </div>
         <div className="pod-stats">
           <div><span className="ps-val">{byCarrier.length}</span><span className="ps-lab">line{byCarrier.length === 1 ? "" : "s"}</span></div>
-          <div><span className="ps-val">{amounts.length ? formatMoney(Math.min(...amounts)) : "—"}</span><span className="ps-lab">cheapest</span></div>
+          <div><span className="ps-val">{amounts.length ? formatMoney(Math.min(...amounts)) : "—"}</span><span className="ps-lab">cheapest freight</span></div>
         </div>
       </div>
 
@@ -169,7 +166,7 @@ function PodFocus({ pod, rates, freeTime, onClear }: { pod: Port; rates: Rate[];
 
       <div className="cards">
         {byCarrier.map((group, i) => (
-          <CarrierCard key={group[0].carrier?.code ?? i} rows={group} pod={pod} freeTime={freeTime} best={i === 0 && byCarrier.length > 1} />
+          <CarrierCard key={group[0].carrier?.code ?? i} rows={group} best={i === 0 && byCarrier.length > 1} />
         ))}
       </div>
     </div>
@@ -180,12 +177,10 @@ function minAmt(rows: Rate[]) {
   return Math.min(...rows.map((r) => r.amount ?? Infinity));
 }
 
-function CarrierCard({ rows, pod, freeTime, best }: { rows: Rate[]; pod: Port; freeTime: FreeTime[]; best: boolean }) {
+function CarrierCard({ rows, best }: { rows: Rate[]; best: boolean }) {
   const c = rows[0].carrier;
-  const ft = matchFreeTime(c?.code, pod, freeTime);
-  const ftDays = ft ? freeTimeDays(ft) : null;
   const ordered = [...rows].sort((a, b) => a.container_type.localeCompare(b.container_type));
-  const hasLineFt = ordered.some((r) => r.free_time_note);
+  const additionals = rows[0].additionals ?? [];
 
   return (
     <div className={`carrier-card ${best ? "best" : ""}`}>
@@ -194,30 +189,21 @@ function CarrierCard({ rows, pod, freeTime, best }: { rows: Rate[]; pod: Port; f
           <span className="dot" style={{ background: c?.color ?? "#003388" }} />
           {c?.name}
         </span>
-        {best && <span className="best-tag">Lowest rate</span>}
+        {best && <span className="best-tag">Lowest freight</span>}
       </div>
       {c?.agent && <div className="cc-agent">via {c.agent}</div>}
 
       <div className="cc-rates">
         {ordered.map((r) => {
           const v = validityStatus(r.valid_to);
-          const extra = r.extra_charges?.[0];
           return (
             <div className="rate-line" key={r.id}>
               <div className="rl-left">
                 <span className="rl-box">{containerLabel(r.container_type)}</span>
-                {(() => {
-                  const bits = [
-                    r.service_scope,
-                    r.ts_port ? `via ${r.ts_port}` : null,
-                    r.free_time_note ? `free time: ${r.free_time_note}` : null,
-                  ].filter(Boolean);
-                  return bits.length ? <span className="rl-svc">{bits.join(" · ")}</span> : null;
-                })()}
+                <span className="rl-cap">Freight</span>
               </div>
               <div className="rl-right">
                 <span className="rate-amt">{formatMoney(r.amount, r.currency)}</span>
-                {extra && <span className="rate-extra">+ {extra.amount}</span>}
                 <span className={`badge ${v}`} title={r.valid_from ? `${formatDate(r.valid_from)} – ${formatDate(r.valid_to)}` : undefined}>
                   {v === "expired" ? "Expired" : formatDate(r.valid_to)}
                 </span>
@@ -229,18 +215,14 @@ function CarrierCard({ rows, pod, freeTime, best }: { rows: Rate[]; pod: Port; f
 
       <Surcharges incl={rows[0].included_surcharges ?? []} excl={rows[0].excluded_surcharges ?? []} />
 
-      {ftDays != null ? (
-        <>
-          <div className="cc-ft">
-            <span className="cc-ft-lab">Free time</span>
-            <span className="cc-ft-val">{ftDays} days{ft?.buy_up_cost ? ` · extend for ${ft.buy_up_cost}` : ""}</span>
+      {additionals.length > 0 && (
+        <div className="cc-add">
+          <span className="cc-add-lab">Additionals (per container)</span>
+          <div className="cc-add-list">
+            {additionals.map((a) => (
+              <span className="add-item" key={a.label}>{a.label} <b>{formatMoney(a.amount)}</b></span>
+            ))}
           </div>
-          {ft?.conditions && <div className="cc-ft-cond">{ft.conditions}</div>}
-        </>
-      ) : hasLineFt ? null : (
-        <div className="cc-ft">
-          <span className="cc-ft-lab">Free time</span>
-          <span className="cc-ft-val muted">Tariff / on request</span>
         </div>
       )}
     </div>
@@ -251,6 +233,7 @@ function Surcharges({ incl, excl }: { incl: string[]; excl: string[] }) {
   if (!incl.length && !excl.length) return null;
   return (
     <div className="cc-surch">
+      <span className="cc-surch-lab">In freight:</span>
       {incl.map((s) => <span key={"i" + s} className="chip">{s}</span>)}
       {excl.length > 0 && <span className="muted-sm" title={"Excluded: " + excl.join(", ")}>· excl {excl.join(", ")}</span>}
     </div>
@@ -259,9 +242,9 @@ function Surcharges({ incl, excl }: { incl: string[]; excl: string[] }) {
 
 /* ---------------- Browse table (all lanes) ---------------- */
 function BrowseTable({
-  rows, freeTime, sort, asc, onSort, onPick,
+  rows, sort, asc, onSort, onPick,
 }: {
-  rows: Rate[]; freeTime: FreeTime[]; sort: SortKey; asc: boolean;
+  rows: Rate[]; sort: SortKey; asc: boolean;
   onSort: (k: SortKey) => void; onPick: (podId: string) => void;
 }) {
   const sorted = useMemo(() => {
@@ -292,10 +275,10 @@ function BrowseTable({
       <div className="kpis">
         <Kpi label="Rate lines" value={String(kpis.rows)} />
         <Kpi label="Destinations" value={String(kpis.lanes)} />
-        <Kpi label="Cheapest" value={formatMoney(kpis.cheapest)} />
+        <Kpi label="Cheapest freight" value={formatMoney(kpis.cheapest)} />
         <Kpi label="Regions" value={String(kpis.regions)} />
       </div>
-      <p className="hint">Tip: pick a <b>destination</b> above to compare every line on that lane side by side, with free time.</p>
+      <p className="hint">Tip: pick a <b>destination</b> above to compare every line on that lane side by side.</p>
       <div className="tablecard">
         <div className="scroll">
           <table>
@@ -304,20 +287,19 @@ function BrowseTable({
                 <th className="sortable" onClick={() => onSort("carrier")}>Line ⇅</th>
                 <th className="sortable" onClick={() => onSort("pod")}>Destination ⇅</th>
                 <th>Box</th>
-                <th className="sortable" onClick={() => onSort("rate")}>All-in rate ⇅</th>
-                <th>Incl. / excl.</th>
-                <th>Free time</th>
+                <th className="sortable" onClick={() => onSort("rate")}>Freight ⇅</th>
+                <th>Additionals</th>
+                <th>In freight</th>
                 <th>Validity</th>
               </tr>
             </thead>
             <tbody>
               {sorted.map((r) => {
                 const v = validityStatus(r.valid_to);
-                const extra = r.extra_charges?.[0];
                 const incl = r.included_surcharges ?? [];
                 const excl = r.excluded_surcharges ?? [];
-                const ft = matchFreeTime(r.carrier?.code, r.pod, freeTime);
-                const ftDays = ft ? freeTimeDays(ft) : null;
+                const add = r.additionals ?? [];
+                const addSum = addTotal(r);
                 return (
                   <tr key={r.id} className="clickable" onClick={() => r.pod && onPick(r.pod.id)}>
                     <td>
@@ -331,9 +313,14 @@ function BrowseTable({
                       <div className="dest-sub">{r.pod?.unlocode} · {r.pod?.region}</div>
                     </td>
                     <td style={{ whiteSpace: "nowrap", color: "var(--muted)" }}>{containerLabel(r.container_type)}</td>
-                    <td>
-                      <div className="rate-amt">{formatMoney(r.amount, r.currency)}</div>
-                      {extra && <div className="rate-extra">+ {extra.amount}</div>}
+                    <td><div className="rate-amt">{formatMoney(r.amount, r.currency)}</div></td>
+                    <td style={{ minWidth: 120 }}>
+                      {add.length > 0 ? (
+                        <div className="add-cell" title={add.map((a) => `${a.label} ${formatMoney(a.amount)}`).join(", ")}>
+                          <span className="add-sum">+ {formatMoney(addSum)}</span>
+                          <span className="muted-sm">{add.map((a) => a.label).join(", ")}</span>
+                        </div>
+                      ) : <span className="muted-sm">—</span>}
                     </td>
                     <td>
                       <div className="chips">
@@ -341,9 +328,6 @@ function BrowseTable({
                         {incl.length > 4 && <span className="muted-sm">+{incl.length - 4}</span>}
                         {excl.length > 0 && <span className="muted-sm" title={"Excluded: " + excl.join(", ")}>· excl {excl.length}</span>}
                       </div>
-                    </td>
-                    <td style={{ color: "var(--muted)", minWidth: 130 }}>
-                      {r.free_time_note ? r.free_time_note : ftDays != null ? `${ftDays} days` : ft ? "Tariff" : "—"}
                     </td>
                     <td>
                       <span className={`badge ${v}`} title={r.valid_from ? `${formatDate(r.valid_from)} – ${formatDate(r.valid_to)}` : undefined}>

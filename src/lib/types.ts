@@ -30,6 +30,7 @@ export interface Rate {
   included_surcharges: string[] | null;
   excluded_surcharges: string[] | null;
   extra_charges: ExtraCharge[] | null;
+  additionals: { code?: string; label: string; amount: number }[] | null;
   service_scope: string | null;
   routing: string | null;
   ts_port: string | null;

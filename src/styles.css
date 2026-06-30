@@ -178,13 +178,19 @@ tbody tr:hover { background: #fafbfc; }
 .rl-left { display: flex; flex-direction: column; }
 .rl-box { font-size: 14px; color: var(--text); font-weight: 500; }
 .rl-svc { font-size: 11px; color: var(--faint); }
+.rl-cap { font-size: 10.5px; text-transform: uppercase; letter-spacing: .05em; color: var(--faint); }
 .rl-right { display: flex; align-items: center; gap: 10px; }
 .cc-surch { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; margin-bottom: 12px; }
-.cc-ft { display: flex; align-items: baseline; gap: 10px; border-top: 1px solid var(--line); padding-top: 12px; }
-.cc-ft-lab { font-size: 11px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
-.cc-ft-val { font-size: 15px; font-weight: 600; color: var(--navy-deep); }
-.cc-ft-val.muted { font-weight: 400; color: var(--faint); }
-.cc-ft-cond { font-size: 12px; color: var(--muted); margin-top: 6px; line-height: 1.5; }
+.cc-surch-lab { font-size: 10.5px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); margin-right: 2px; }
+
+/* additionals (bifurcation) */
+.cc-add { border-top: 1px solid var(--line); padding-top: 12px; }
+.cc-add-lab { display: block; font-size: 10.5px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); margin-bottom: 6px; }
+.cc-add-list { display: flex; flex-wrap: wrap; gap: 8px; }
+.add-item { font-size: 13px; color: var(--text); background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 4px 10px; }
+.add-item b { color: var(--navy-deep); }
+.add-cell { display: flex; flex-direction: column; }
+.add-sum { font-weight: 600; color: var(--navy-deep); white-space: nowrap; }
 
 tr.clickable { cursor: pointer; }
 
