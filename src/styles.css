@@ -192,6 +192,7 @@ tbody tr:hover { background: #fafbfc; }
 .add-cell { display: flex; flex-direction: column; }
 .add-sum { font-weight: 600; color: var(--navy-deep); white-space: nowrap; }
 
+th.num, td.num { text-align: right; white-space: nowrap; }
 tr.clickable { cursor: pointer; }
 
 @media (max-width: 720px) {
