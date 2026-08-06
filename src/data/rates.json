@@ -1,0 +1,9466 @@
+[
+{
+"id": "MAERSK-ESVLC-40HR-0",
+"container_type": "40HR",
+"commodity": "Frozen - Fish",
+"currency": "USD",
+"amount": 3697,
+"included_surcharges": [
+"BAS",
+"EBS",
+"ECS"
+],
+"excluded_surcharges": [
+"EMS"
+],
+"extra_charges": [
+{
+"code": "BAS",
+"amount": 497.0
+},
+{
+"code": "EBS",
+"amount": 600.0
+},
+{
+"code": "ECS",
+"amount": 2600.0
+},
+{
+"code": "EMS",
+"amount": 201.0,
+"note": "not in freight"
+}
+],
+"additionals": [
+{
+"code": "CP2",
+"label": "Captain Peter",
+"amount": 50
+},
+{
+"code": "EXP",
+"label": "Export service",
+"amount": 11
+}
+],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-09-30",
+"remarks": "Freight = BAS+EBS+ECS. Additionals: Captain Peter 50 + Export 11.",
+"source_file": "Maersk contract 3148996 (Quote_2)",
+"carrier": {
+"id": "MAERSK",
+"code": "MAERSK",
+"name": "Maersk A/S",
+"agent": "Maersk India (contract 3148996)",
+"color": "#42B0D5",
+"schedule_url": "https://www.maersk.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "ESVLC",
+"unlocode": "ESVLC",
+"name": "Valencia",
+"country": "Spain",
+"region": "Mediterranean"
+}
+},
+{
+"id": "MAERSK-GBBEL-40HR-1",
+"container_type": "40HR",
+"commodity": "Frozen - Fish",
+"currency": "USD",
+"amount": 4515,
+"included_surcharges": [
+"BAS",
+"EBS",
+"ECS"
+],
+"excluded_surcharges": [
+"ERS"
+],
+"extra_charges": [
+{
+"code": "BAS",
+"amount": 1315.0
+},
+{
+"code": "EBS",
+"amount": 600.0
+},
+{
+"code": "ECS",
+"amount": 2600.0
+},
+{
+"code": "ERS",
+"amount": 110.0,
+"note": "not in freight"
+}
+],
+"additionals": [
+{
+"code": "CP2",
+"label": "Captain Peter",
+"amount": 50
+},
+{
+"code": "EXP",
+"label": "Export service",
+"amount": 11
+}
+],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-09-30",
+"remarks": "Freight = BAS+EBS+ECS. Additionals: Captain Peter 50 + Export 11.",
+"source_file": "Maersk contract 3148996 (Quote_2)",
+"carrier": {
+"id": "MAERSK",
+"code": "MAERSK",
+"name": "Maersk A/S",
+"agent": "Maersk India (contract 3148996)",
+"color": "#42B0D5",
+"schedule_url": "https://www.maersk.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "GBBEL",
+"unlocode": "GBBEL",
+"name": "Belfast",
+"country": "United Kingdom",
+"region": "North Europe"
+}
+},
+{
+"id": "MAERSK-FRLEH-40HR-2",
+"container_type": "40HR",
+"commodity": "Frozen - Fish",
+"currency": "USD",
+"amount": 3575,
+"included_surcharges": [
+"BAS",
+"EBS",
+"ECS"
+],
+"excluded_surcharges": [
+"EMS",
+"ERS"
+],
+"extra_charges": [
+{
+"code": "BAS",
+"amount": 375.0
+},
+{
+"code": "EBS",
+"amount": 600.0
+},
+{
+"code": "ECS",
+"amount": 2600.0
+},
+{
+"code": "EMS",
+"amount": 238.0,
+"note": "not in freight"
+},
+{
+"code": "ERS",
+"amount": 110.0,
+"note": "not in freight"
+}
+],
+"additionals": [
+{
+"code": "CP2",
+"label": "Captain Peter",
+"amount": 50
+},
+{
+"code": "EXP",
+"label": "Export service",
+"amount": 11
+}
+],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-09-30",
+"remarks": "Freight = BAS+EBS+ECS. Additionals: Captain Peter 50 + Export 11.",
+"source_file": "Maersk contract 3148996 (Quote_2)",
+"carrier": {
+"id": "MAERSK",
+"code": "MAERSK",
+"name": "Maersk A/S",
+"agent": "Maersk India (contract 3148996)",
+"color": "#42B0D5",
+"schedule_url": "https://www.maersk.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "FRLEH",
+"unlocode": "FRLEH",
+"name": "Le Havre",
+"country": "France",
+"region": "North Europe"
+}
+},
+{
+"id": "MAERSK-GBSOU-40HR-3",
+"container_type": "40HR",
+"commodity": "Frozen - Seafood",
+"currency": "USD",
+"amount": 5525,
+"included_surcharges": [
+"BAS",
+"EBS",
+"ECS"
+],
+"excluded_surcharges": [
+"ERS"
+],
+"extra_charges": [
+{
+"code": "BAS",
+"amount": 2325.0
+},
+{
+"code": "EBS",
+"amount": 600.0
+},
+{
+"code": "ECS",
+"amount": 2600.0
+},
+{
+"code": "ERS",
+"amount": 110.0,
+"note": "not in freight"
+}
+],
+"additionals": [
+{
+"code": "CP2",
+"label": "Captain Peter",
+"amount": 50
+},
+{
+"code": "EXP",
+"label": "Export service",
+"amount": 11
+}
+],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-09-30",
+"remarks": "Freight = BAS+EBS+ECS. Additionals: Captain Peter 50 + Export 11.",
+"source_file": "Maersk contract 3148996 (Quote_2)",
+"carrier": {
+"id": "MAERSK",
+"code": "MAERSK",
+"name": "Maersk A/S",
+"agent": "Maersk India (contract 3148996)",
+"color": "#42B0D5",
+"schedule_url": "https://www.maersk.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "GBSOU",
+"unlocode": "GBSOU",
+"name": "Southampton",
+"country": "United Kingdom",
+"region": "North Europe"
+}
+},
+{
+"id": "MAERSK-AEKLF-40HR-4",
+"container_type": "40HR",
+"commodity": "Frozen - Fish",
+"currency": "USD",
+"amount": 5810,
+"included_surcharges": [
+"BAS",
+"EBS",
+"ECS"
+],
+"excluded_surcharges": [
+"ERS"
+],
+"extra_charges": [
+{
+"code": "BAS",
+"amount": 1310.0
+},
+{
+"code": "EBS",
+"amount": 300.0
+},
+{
+"code": "ECS",
+"amount": 4200.0
+},
+{
+"code": "ERS",
+"amount": 70.0,
+"note": "not in freight"
+}
+],
+"additionals": [
+{
+"code": "CP2",
+"label": "Captain Peter",
+"amount": 50
+},
+{
+"code": "EXP",
+"label": "Export service",
+"amount": 11
+}
+],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-09-30",
+"remarks": "Freight = BAS+EBS+ECS. Additionals: Captain Peter 50 + Export 11.",
+"source_file": "Maersk contract 3148996 (Quote_2)",
+"carrier": {
+"id": "MAERSK",
+"code": "MAERSK",
+"name": "Maersk A/S",
+"agent": "Maersk India (contract 3148996)",
+"color": "#42B0D5",
+"schedule_url": "https://www.maersk.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "AEKLF",
+"unlocode": "AEKLF",
+"name": "Khor Fakkan",
+"country": "UAE",
+"region": "Middle East"
+}
+},
+{
+"id": "MAERSK-JPTYO-40HR-5",
+"container_type": "40HR",
+"commodity": "Frozen - Fish",
+"currency": "USD",
+"amount": 2303,
+"included_surcharges": [
+"BAS",
+"EBS",
+"ECS"
+],
+"excluded_surcharges": [],
+"extra_charges": [
+{
+"code": "BAS",
+"amount": 2003.0
+},
+{
+"code": "EBS",
+"amount": 300.0
+},
+{
+"code": "ECS",
+"amount": 0
+}
+],
+"additionals": [
+{
+"code": "CP2",
+"label": "Captain Peter",
+"amount": 50
+},
+{
+"code": "EXP",
+"label": "Export service",
+"amount": 11
+}
+],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-09-30",
+"remarks": "Freight = BAS+EBS+ECS. Additionals: Captain Peter 50 + Export 11.",
+"source_file": "Maersk contract 3148996 (Quote_2)",
+"carrier": {
+"id": "MAERSK",
+"code": "MAERSK",
+"name": "Maersk A/S",
+"agent": "Maersk India (contract 3148996)",
+"color": "#42B0D5",
+"schedule_url": "https://www.maersk.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "JPTYO",
+"unlocode": "JPTYO",
+"name": "Tokyo",
+"country": "Japan",
+"region": "Far East"
+}
+},
+{
+"id": "MAERSK-JPYOK-40HR-6",
+"container_type": "40HR",
+"commodity": "Frozen - Fish",
+"currency": "USD",
+"amount": 2713,
+"included_surcharges": [
+"BAS",
+"EBS",
+"ECS"
+],
+"excluded_surcharges": [],
+"extra_charges": [
+{
+"code": "BAS",
+"amount": 2413.0
+},
+{
+"code": "EBS",
+"amount": 300.0
+},
+{
+"code": "ECS",
+"amount": 0
+}
+],
+"additionals": [
+{
+"code": "CP2",
+"label": "Captain Peter",
+"amount": 50
+},
+{
+"code": "EXP",
+"label": "Export service",
+"amount": 11
+}
+],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-09-30",
+"remarks": "Freight = BAS+EBS+ECS. Additionals: Captain Peter 50 + Export 11.",
+"source_file": "Maersk contract 3148996 (Quote_2)",
+"carrier": {
+"id": "MAERSK",
+"code": "MAERSK",
+"name": "Maersk A/S",
+"agent": "Maersk India (contract 3148996)",
+"color": "#42B0D5",
+"schedule_url": "https://www.maersk.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "JPYOK",
+"unlocode": "JPYOK",
+"name": "Yokohama",
+"country": "Japan",
+"region": "Far East"
+}
+},
+{
+"id": "MAERSK-ITNAP-40HR-7",
+"container_type": "40HR",
+"commodity": "Frozen - Seafood",
+"currency": "USD",
+"amount": 4197,
+"included_surcharges": [
+"BAS",
+"EBS",
+"ECS"
+],
+"excluded_surcharges": [
+"EMS"
+],
+"extra_charges": [
+{
+"code": "BAS",
+"amount": 997.0
+},
+{
+"code": "EBS",
+"amount": 600.0
+},
+{
+"code": "ECS",
+"amount": 2600.0
+},
+{
+"code": "EMS",
+"amount": 201.0,
+"note": "not in freight"
+}
+],
+"additionals": [
+{
+"code": "CP2",
+"label": "Captain Peter",
+"amount": 50
+},
+{
+"code": "EXP",
+"label": "Export service",
+"amount": 11
+}
+],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-09-30",
+"remarks": "Freight = BAS+EBS+ECS. Additionals: Captain Peter 50 + Export 11.",
+"source_file": "Maersk contract 3148996 (Quote_2)",
+"carrier": {
+"id": "MAERSK",
+"code": "MAERSK",
+"name": "Maersk A/S",
+"agent": "Maersk India (contract 3148996)",
+"color": "#42B0D5",
+"schedule_url": "https://www.maersk.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "ITNAP",
+"unlocode": "ITNAP",
+"name": "Naples",
+"country": "Italy",
+"region": "Mediterranean"
+}
+},
+{
+"id": "MAERSK-ESVGO-40HR-8",
+"container_type": "40HR",
+"commodity": "Frozen - Seafood",
+"currency": "USD",
+"amount": 4297,
+"included_surcharges": [
+"BAS",
+"EBS",
+"ECS"
+],
+"excluded_surcharges": [
+"EMS"
+],
+"extra_charges": [
+{
+"code": "BAS",
+"amount": 1097.0
+},
+{
+"code": "EBS",
+"amount": 600.0
+},
+{
+"code": "ECS",
+"amount": 2600.0
+},
+{
+"code": "EMS",
+"amount": 201.0,
+"note": "not in freight"
+}
+],
+"additionals": [
+{
+"code": "CP2",
+"label": "Captain Peter",
+"amount": 50
+},
+{
+"code": "EXP",
+"label": "Export service",
+"amount": 11
+}
+],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-09-30",
+"remarks": "Freight = BAS+EBS+ECS. Additionals: Captain Peter 50 + Export 11.",
+"source_file": "Maersk contract 3148996 (Quote_2)",
+"carrier": {
+"id": "MAERSK",
+"code": "MAERSK",
+"name": "Maersk A/S",
+"agent": "Maersk India (contract 3148996)",
+"color": "#42B0D5",
+"schedule_url": "https://www.maersk.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "ESVGO",
+"unlocode": "ESVGO",
+"name": "Vigo",
+"country": "Spain",
+"region": "North Europe"
+}
+},
+{
+"id": "MAERSK-CNNGB-40HR-9",
+"container_type": "40HR",
+"commodity": "Frozen - Fish",
+"currency": "USD",
+"amount": 2195,
+"included_surcharges": [
+"BAS",
+"EBS",
+"ECS"
+],
+"excluded_surcharges": [],
+"extra_charges": [
+{
+"code": "BAS",
+"amount": 1895.0
+},
+{
+"code": "EBS",
+"amount": 300.0
+},
+{
+"code": "ECS",
+"amount": 0
+}
+],
+"additionals": [
+{
+"code": "CP2",
+"label": "Captain Peter",
+"amount": 50
+},
+{
+"code": "EXP",
+"label": "Export service",
+"amount": 11
+}
+],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-09-30",
+"remarks": "Freight = BAS+EBS+ECS. Additionals: Captain Peter 50 + Export 11.",
+"source_file": "Maersk contract 3148996 (Quote_2)",
+"carrier": {
+"id": "MAERSK",
+"code": "MAERSK",
+"name": "Maersk A/S",
+"agent": "Maersk India (contract 3148996)",
+"color": "#42B0D5",
+"schedule_url": "https://www.maersk.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "CNNGB",
+"unlocode": "CNNGB",
+"name": "Ningbo",
+"country": "China",
+"region": "Far East"
+}
+},
+{
+"id": "MAERSK-GRSKG-40HR-10",
+"container_type": "40HR",
+"commodity": "Frozen - Fish",
+"currency": "USD",
+"amount": 4462,
+"included_surcharges": [
+"BAS",
+"EBS",
+"ECS"
+],
+"excluded_surcharges": [
+"EMS"
+],
+"extra_charges": [
+{
+"code": "BAS",
+"amount": 1262.0
+},
+{
+"code": "EBS",
+"amount": 600.0
+},
+{
+"code": "ECS",
+"amount": 2600.0
+},
+{
+"code": "EMS",
+"amount": 201.0,
+"note": "not in freight"
+}
+],
+"additionals": [
+{
+"code": "CP2",
+"label": "Captain Peter",
+"amount": 50
+},
+{
+"code": "EXP",
+"label": "Export service",
+"amount": 11
+}
+],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-09-30",
+"remarks": "Freight = BAS+EBS+ECS. Additionals: Captain Peter 50 + Export 11.",
+"source_file": "Maersk contract 3148996 (Quote_2)",
+"carrier": {
+"id": "MAERSK",
+"code": "MAERSK",
+"name": "Maersk A/S",
+"agent": "Maersk India (contract 3148996)",
+"color": "#42B0D5",
+"schedule_url": "https://www.maersk.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "GRSKG",
+"unlocode": "GRSKG",
+"name": "Thessaloniki",
+"country": "Greece",
+"region": "Mediterranean"
+}
+},
+{
+"id": "MAERSK-CNTAO-40HR-11",
+"container_type": "40HR",
+"commodity": "Frozen - Fish",
+"currency": "USD",
+"amount": 2195,
+"included_surcharges": [
+"BAS",
+"EBS",
+"ECS"
+],
+"excluded_surcharges": [],
+"extra_charges": [
+{
+"code": "BAS",
+"amount": 1895.0
+},
+{
+"code": "EBS",
+"amount": 300.0
+},
+{
+"code": "ECS",
+"amount": 0
+}
+],
+"additionals": [
+{
+"code": "CP2",
+"label": "Captain Peter",
+"amount": 50
+},
+{
+"code": "EXP",
+"label": "Export service",
+"amount": 11
+}
+],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-09-30",
+"remarks": "Freight = BAS+EBS+ECS. Additionals: Captain Peter 50 + Export 11.",
+"source_file": "Maersk contract 3148996 (Quote_2)",
+"carrier": {
+"id": "MAERSK",
+"code": "MAERSK",
+"name": "Maersk A/S",
+"agent": "Maersk India (contract 3148996)",
+"color": "#42B0D5",
+"schedule_url": "https://www.maersk.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "CNTAO",
+"unlocode": "CNTAO",
+"name": "Qingdao",
+"country": "China",
+"region": "Far East"
+}
+},
+{
+"id": "MAERSK-ITGOA-40HR-12",
+"container_type": "40HR",
+"commodity": "Frozen - Fish",
+"currency": "USD",
+"amount": 4047,
+"included_surcharges": [
+"BAS",
+"EBS",
+"ECS"
+],
+"excluded_surcharges": [
+"EMS"
+],
+"extra_charges": [
+{
+"code": "BAS",
+"amount": 847.0
+},
+{
+"code": "EBS",
+"amount": 600.0
+},
+{
+"code": "ECS",
+"amount": 2600.0
+},
+{
+"code": "EMS",
+"amount": 201.0,
+"note": "not in freight"
+}
+],
+"additionals": [
+{
+"code": "CP2",
+"label": "Captain Peter",
+"amount": 50
+},
+{
+"code": "EXP",
+"label": "Export service",
+"amount": 11
+}
+],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-09-30",
+"remarks": "Freight = BAS+EBS+ECS. Additionals: Captain Peter 50 + Export 11.",
+"source_file": "Maersk contract 3148996 (Quote_2)",
+"carrier": {
+"id": "MAERSK",
+"code": "MAERSK",
+"name": "Maersk A/S",
+"agent": "Maersk India (contract 3148996)",
+"color": "#42B0D5",
+"schedule_url": "https://www.maersk.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "ITGOA",
+"unlocode": "ITGOA",
+"name": "Genoa",
+"country": "Italy",
+"region": "Mediterranean"
+}
+},
+{
+"id": "MAERSK-THLCH-40HR-13",
+"container_type": "40HR",
+"commodity": "Frozen - Fish",
+"currency": "USD",
+"amount": 2195,
+"included_surcharges": [
+"BAS",
+"EBS",
+"ECS"
+],
+"excluded_surcharges": [],
+"extra_charges": [
+{
+"code": "BAS",
+"amount": 1895.0
+},
+{
+"code": "EBS",
+"amount": 300.0
+},
+{
+"code": "ECS",
+"amount": 0
+}
+],
+"additionals": [
+{
+"code": "CP2",
+"label": "Captain Peter",
+"amount": 50
+},
+{
+"code": "EXP",
+"label": "Export service",
+"amount": 11
+}
+],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-09-30",
+"remarks": "Freight = BAS+EBS+ECS. Additionals: Captain Peter 50 + Export 11.",
+"source_file": "Maersk contract 3148996 (Quote_2)",
+"carrier": {
+"id": "MAERSK",
+"code": "MAERSK",
+"name": "Maersk A/S",
+"agent": "Maersk India (contract 3148996)",
+"color": "#42B0D5",
+"schedule_url": "https://www.maersk.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "THLCH",
+"unlocode": "THLCH",
+"name": "Laem Chabang",
+"country": "Thailand",
+"region": "Far East"
+}
+},
+{
+"id": "MAERSK-DEBRV-40HR-14",
+"container_type": "40HR",
+"commodity": "Frozen - Fish",
+"currency": "USD",
+"amount": 3625,
+"included_surcharges": [
+"BAS",
+"EBS",
+"ECS"
+],
+"excluded_surcharges": [
+"EMS",
+"ERS"
+],
+"extra_charges": [
+{
+"code": "BAS",
+"amount": 425.0
+},
+{
+"code": "EBS",
+"amount": 600.0
+},
+{
+"code": "ECS",
+"amount": 2600.0
+},
+{
+"code": "EMS",
+"amount": 238.0,
+"note": "not in freight"
+},
+{
+"code": "ERS",
+"amount": 110.0,
+"note": "not in freight"
+}
+],
+"additionals": [
+{
+"code": "CP2",
+"label": "Captain Peter",
+"amount": 50
+},
+{
+"code": "EXP",
+"label": "Export service",
+"amount": 11
+}
+],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-09-30",
+"remarks": "Freight = BAS+EBS+ECS. Additionals: Captain Peter 50 + Export 11.",
+"source_file": "Maersk contract 3148996 (Quote_2)",
+"carrier": {
+"id": "MAERSK",
+"code": "MAERSK",
+"name": "Maersk A/S",
+"agent": "Maersk India (contract 3148996)",
+"color": "#42B0D5",
+"schedule_url": "https://www.maersk.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "DEBRV",
+"unlocode": "DEBRV",
+"name": "Bremerhaven",
+"country": "Germany",
+"region": "North Europe"
+}
+},
+{
+"id": "MAERSK-CNZHA-40HR-15",
+"container_type": "40HR",
+"commodity": "Frozen - Fish",
+"currency": "USD",
+"amount": 2783,
+"included_surcharges": [
+"BAS",
+"EBS",
+"ECS"
+],
+"excluded_surcharges": [],
+"extra_charges": [
+{
+"code": "BAS",
+"amount": 2483.0
+},
+{
+"code": "EBS",
+"amount": 300.0
+},
+{
+"code": "ECS",
+"amount": 0
+}
+],
+"additionals": [
+{
+"code": "CP2",
+"label": "Captain Peter",
+"amount": 50
+},
+{
+"code": "EXP",
+"label": "Export service",
+"amount": 11
+}
+],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-09-30",
+"remarks": "Freight = BAS+EBS+ECS. Additionals: Captain Peter 50 + Export 11.",
+"source_file": "Maersk contract 3148996 (Quote_2)",
+"carrier": {
+"id": "MAERSK",
+"code": "MAERSK",
+"name": "Maersk A/S",
+"agent": "Maersk India (contract 3148996)",
+"color": "#42B0D5",
+"schedule_url": "https://www.maersk.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "CNZHA",
+"unlocode": "CNZHA",
+"name": "Zhanjiang",
+"country": "China",
+"region": "Far East"
+}
+},
+{
+"id": "MAERSK-JPNGO-40HR-16",
+"container_type": "40HR",
+"commodity": "Frozen - Fish",
+"currency": "USD",
+"amount": 3067,
+"included_surcharges": [
+"BAS",
+"EBS",
+"ECS"
+],
+"excluded_surcharges": [],
+"extra_charges": [
+{
+"code": "BAS",
+"amount": 2767.0
+},
+{
+"code": "EBS",
+"amount": 300.0
+},
+{
+"code": "ECS",
+"amount": 0
+}
+],
+"additionals": [
+{
+"code": "CP2",
+"label": "Captain Peter",
+"amount": 50
+},
+{
+"code": "EXP",
+"label": "Export service",
+"amount": 11
+}
+],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-09-30",
+"remarks": "Freight = BAS+EBS+ECS. Additionals: Captain Peter 50 + Export 11.",
+"source_file": "Maersk contract 3148996 (Quote_2)",
+"carrier": {
+"id": "MAERSK",
+"code": "MAERSK",
+"name": "Maersk A/S",
+"agent": "Maersk India (contract 3148996)",
+"color": "#42B0D5",
+"schedule_url": "https://www.maersk.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "JPNGO",
+"unlocode": "JPNGO",
+"name": "Nagoya",
+"country": "Japan",
+"region": "Far East"
+}
+},
+{
+"id": "MAERSK-FRFOS-40HR-17",
+"container_type": "40HR",
+"commodity": "Frozen - Seafood",
+"currency": "USD",
+"amount": 3947,
+"included_surcharges": [
+"BAS",
+"EBS",
+"ECS"
+],
+"excluded_surcharges": [
+"EMS"
+],
+"extra_charges": [
+{
+"code": "BAS",
+"amount": 747.0
+},
+{
+"code": "EBS",
+"amount": 600.0
+},
+{
+"code": "ECS",
+"amount": 2600.0
+},
+{
+"code": "EMS",
+"amount": 201.0,
+"note": "not in freight"
+}
+],
+"additionals": [
+{
+"code": "CP2",
+"label": "Captain Peter",
+"amount": 50
+},
+{
+"code": "EXP",
+"label": "Export service",
+"amount": 11
+}
+],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-09-30",
+"remarks": "Freight = BAS+EBS+ECS. Additionals: Captain Peter 50 + Export 11.",
+"source_file": "Maersk contract 3148996 (Quote_2)",
+"carrier": {
+"id": "MAERSK",
+"code": "MAERSK",
+"name": "Maersk A/S",
+"agent": "Maersk India (contract 3148996)",
+"color": "#42B0D5",
+"schedule_url": "https://www.maersk.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "FRFOS",
+"unlocode": "FRFOS",
+"name": "Fos-Sur-Mer",
+"country": "France",
+"region": "Mediterranean"
+}
+},
+{
+"id": "MAERSK-DEHAM-40HR-18",
+"container_type": "40HR",
+"commodity": "Frozen - Seafood",
+"currency": "USD",
+"amount": 3625,
+"included_surcharges": [
+"BAS",
+"EBS",
+"ECS"
+],
+"excluded_surcharges": [
+"EMS",
+"ERS"
+],
+"extra_charges": [
+{
+"code": "BAS",
+"amount": 425.0
+},
+{
+"code": "EBS",
+"amount": 600.0
+},
+{
+"code": "ECS",
+"amount": 2600.0
+},
+{
+"code": "EMS",
+"amount": 238.0,
+"note": "not in freight"
+},
+{
+"code": "ERS",
+"amount": 110.0,
+"note": "not in freight"
+}
+],
+"additionals": [
+{
+"code": "CP2",
+"label": "Captain Peter",
+"amount": 50
+},
+{
+"code": "EXP",
+"label": "Export service",
+"amount": 11
+}
+],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-09-30",
+"remarks": "Freight = BAS+EBS+ECS. Additionals: Captain Peter 50 + Export 11.",
+"source_file": "Maersk contract 3148996 (Quote_2)",
+"carrier": {
+"id": "MAERSK",
+"code": "MAERSK",
+"name": "Maersk A/S",
+"agent": "Maersk India (contract 3148996)",
+"color": "#42B0D5",
+"schedule_url": "https://www.maersk.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "DEHAM",
+"unlocode": "DEHAM",
+"name": "Hamburg",
+"country": "Germany",
+"region": "North Europe"
+}
+},
+{
+"id": "MAERSK-GRPIR-40HR-19",
+"container_type": "40HR",
+"commodity": "Frozen - Fish",
+"currency": "USD",
+"amount": 4010,
+"included_surcharges": [
+"BAS",
+"EBS",
+"ECS"
+],
+"excluded_surcharges": [
+"EMS"
+],
+"extra_charges": [
+{
+"code": "BAS",
+"amount": 810.0
+},
+{
+"code": "EBS",
+"amount": 600.0
+},
+{
+"code": "ECS",
+"amount": 2600.0
+},
+{
+"code": "EMS",
+"amount": 201.0,
+"note": "not in freight"
+}
+],
+"additionals": [
+{
+"code": "CP2",
+"label": "Captain Peter",
+"amount": 50
+},
+{
+"code": "EXP",
+"label": "Export service",
+"amount": 11
+}
+],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-09-30",
+"remarks": "Freight = BAS+EBS+ECS. Additionals: Captain Peter 50 + Export 11.",
+"source_file": "Maersk contract 3148996 (Quote_2)",
+"carrier": {
+"id": "MAERSK",
+"code": "MAERSK",
+"name": "Maersk A/S",
+"agent": "Maersk India (contract 3148996)",
+"color": "#42B0D5",
+"schedule_url": "https://www.maersk.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "GRPIR",
+"unlocode": "GRPIR",
+"name": "Piraeus",
+"country": "Greece",
+"region": "Mediterranean"
+}
+},
+{
+"id": "MAERSK-JPUKB-40HR-20",
+"container_type": "40HR",
+"commodity": "Frozen - Fish",
+"currency": "USD",
+"amount": 2303,
+"included_surcharges": [
+"BAS",
+"EBS",
+"ECS"
+],
+"excluded_surcharges": [],
+"extra_charges": [
+{
+"code": "BAS",
+"amount": 2003.0
+},
+{
+"code": "EBS",
+"amount": 300.0
+},
+{
+"code": "ECS",
+"amount": 0
+}
+],
+"additionals": [
+{
+"code": "CP2",
+"label": "Captain Peter",
+"amount": 50
+},
+{
+"code": "EXP",
+"label": "Export service",
+"amount": 11
+}
+],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-09-30",
+"remarks": "Freight = BAS+EBS+ECS. Additionals: Captain Peter 50 + Export 11.",
+"source_file": "Maersk contract 3148996 (Quote_2)",
+"carrier": {
+"id": "MAERSK",
+"code": "MAERSK",
+"name": "Maersk A/S",
+"agent": "Maersk India (contract 3148996)",
+"color": "#42B0D5",
+"schedule_url": "https://www.maersk.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "JPUKB",
+"unlocode": "JPUKB",
+"name": "Kobe",
+"country": "Japan",
+"region": "Far East"
+}
+},
+{
+"id": "MAERSK-BEANR-40HR-21",
+"container_type": "40HR",
+"commodity": "Frozen - Fish",
+"currency": "USD",
+"amount": 3625,
+"included_surcharges": [
+"BAS",
+"EBS",
+"ECS"
+],
+"excluded_surcharges": [
+"EMS",
+"ERS"
+],
+"extra_charges": [
+{
+"code": "BAS",
+"amount": 425.0
+},
+{
+"code": "EBS",
+"amount": 600.0
+},
+{
+"code": "ECS",
+"amount": 2600.0
+},
+{
+"code": "EMS",
+"amount": 238.0,
+"note": "not in freight"
+},
+{
+"code": "ERS",
+"amount": 110.0,
+"note": "not in freight"
+}
+],
+"additionals": [
+{
+"code": "CP2",
+"label": "Captain Peter",
+"amount": 50
+},
+{
+"code": "EXP",
+"label": "Export service",
+"amount": 11
+}
+],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-09-30",
+"remarks": "Freight = BAS+EBS+ECS. Additionals: Captain Peter 50 + Export 11.",
+"source_file": "Maersk contract 3148996 (Quote_2)",
+"carrier": {
+"id": "MAERSK",
+"code": "MAERSK",
+"name": "Maersk A/S",
+"agent": "Maersk India (contract 3148996)",
+"color": "#42B0D5",
+"schedule_url": "https://www.maersk.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "BEANR",
+"unlocode": "BEANR",
+"name": "Antwerp",
+"country": "Belgium",
+"region": "North Europe"
+}
+},
+{
+"id": "MAERSK-PTLEI-40HR-22",
+"container_type": "40HR",
+"commodity": "Frozen - Fish",
+"currency": "USD",
+"amount": 4210,
+"included_surcharges": [
+"BAS",
+"EBS",
+"ECS"
+],
+"excluded_surcharges": [
+"EMS"
+],
+"extra_charges": [
+{
+"code": "BAS",
+"amount": 1010.0
+},
+{
+"code": "EBS",
+"amount": 600.0
+},
+{
+"code": "ECS",
+"amount": 2600.0
+},
+{
+"code": "EMS",
+"amount": 201.0,
+"note": "not in freight"
+}
+],
+"additionals": [
+{
+"code": "CP2",
+"label": "Captain Peter",
+"amount": 50
+},
+{
+"code": "EXP",
+"label": "Export service",
+"amount": 11
+}
+],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-09-30",
+"remarks": "Freight = BAS+EBS+ECS. Additionals: Captain Peter 50 + Export 11.",
+"source_file": "Maersk contract 3148996 (Quote_2)",
+"carrier": {
+"id": "MAERSK",
+"code": "MAERSK",
+"name": "Maersk A/S",
+"agent": "Maersk India (contract 3148996)",
+"color": "#42B0D5",
+"schedule_url": "https://www.maersk.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "PTLEI",
+"unlocode": "PTLEI",
+"name": "Leixoes",
+"country": "Portugal",
+"region": "North Europe"
+}
+},
+{
+"id": "MAERSK-TWKEL-40HR-23",
+"container_type": "40HR",
+"commodity": "Frozen - Fish",
+"currency": "USD",
+"amount": 2560,
+"included_surcharges": [
+"BAS",
+"EBS",
+"ECS"
+],
+"excluded_surcharges": [],
+"extra_charges": [
+{
+"code": "BAS",
+"amount": 2260.0
+},
+{
+"code": "EBS",
+"amount": 300.0
+},
+{
+"code": "ECS",
+"amount": 0
+}
+],
+"additionals": [
+{
+"code": "CP2",
+"label": "Captain Peter",
+"amount": 50
+},
+{
+"code": "EXP",
+"label": "Export service",
+"amount": 11
+}
+],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-09-30",
+"remarks": "Freight = BAS+EBS+ECS. Additionals: Captain Peter 50 + Export 11.",
+"source_file": "Maersk contract 3148996 (Quote_2)",
+"carrier": {
+"id": "MAERSK",
+"code": "MAERSK",
+"name": "Maersk A/S",
+"agent": "Maersk India (contract 3148996)",
+"color": "#42B0D5",
+"schedule_url": "https://www.maersk.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "TWKEL",
+"unlocode": "TWKEL",
+"name": "Keelung",
+"country": "Taiwan",
+"region": "Far East"
+}
+},
+{
+"id": "MAERSK-PLGDN-40HR-24",
+"container_type": "40HR",
+"commodity": "Frozen - Fish",
+"currency": "USD",
+"amount": 4041,
+"included_surcharges": [
+"BAS",
+"EBS",
+"ECS"
+],
+"excluded_surcharges": [
+"EMS",
+"ERS"
+],
+"extra_charges": [
+{
+"code": "BAS",
+"amount": 841.0
+},
+{
+"code": "EBS",
+"amount": 600.0
+},
+{
+"code": "ECS",
+"amount": 2600.0
+},
+{
+"code": "EMS",
+"amount": 238.0,
+"note": "not in freight"
+},
+{
+"code": "ERS",
+"amount": 110.0,
+"note": "not in freight"
+}
+],
+"additionals": [
+{
+"code": "CP2",
+"label": "Captain Peter",
+"amount": 50
+},
+{
+"code": "EXP",
+"label": "Export service",
+"amount": 11
+}
+],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-09-30",
+"remarks": "Freight = BAS+EBS+ECS. Additionals: Captain Peter 50 + Export 11.",
+"source_file": "Maersk contract 3148996 (Quote_2)",
+"carrier": {
+"id": "MAERSK",
+"code": "MAERSK",
+"name": "Maersk A/S",
+"agent": "Maersk India (contract 3148996)",
+"color": "#42B0D5",
+"schedule_url": "https://www.maersk.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "PLGDN",
+"unlocode": "PLGDN",
+"name": "Gdansk",
+"country": "Poland",
+"region": "North Europe"
+}
+},
+{
+"id": "MAERSK-FRDKK-40HR-25",
+"container_type": "40HR",
+"commodity": "Frozen - Seafood",
+"currency": "USD",
+"amount": 7400,
+"included_surcharges": [
+"BAS",
+"EBS",
+"ECS"
+],
+"excluded_surcharges": [
+"EMS",
+"ERS"
+],
+"extra_charges": [
+{
+"code": "BAS",
+"amount": 4200.0
+},
+{
+"code": "EBS",
+"amount": 600.0
+},
+{
+"code": "ECS",
+"amount": 2600.0
+},
+{
+"code": "EMS",
+"amount": 238.0,
+"note": "not in freight"
+},
+{
+"code": "ERS",
+"amount": 110.0,
+"note": "not in freight"
+}
+],
+"additionals": [
+{
+"code": "CP2",
+"label": "Captain Peter",
+"amount": 50
+},
+{
+"code": "EXP",
+"label": "Export service",
+"amount": 11
+}
+],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-09-30",
+"remarks": "Freight = BAS+EBS+ECS. Additionals: Captain Peter 50 + Export 11.",
+"source_file": "Maersk contract 3148996 (Quote_2)",
+"carrier": {
+"id": "MAERSK",
+"code": "MAERSK",
+"name": "Maersk A/S",
+"agent": "Maersk India (contract 3148996)",
+"color": "#42B0D5",
+"schedule_url": "https://www.maersk.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "FRDKK",
+"unlocode": "FRDKK",
+"name": "Dunkerque",
+"country": "France",
+"region": "North Europe"
+}
+},
+{
+"id": "MAERSK-NLRTM-40HR-26",
+"container_type": "40HR",
+"commodity": "Frozen - Fish",
+"currency": "USD",
+"amount": 3625,
+"included_surcharges": [
+"BAS",
+"EBS",
+"ECS"
+],
+"excluded_surcharges": [
+"EMS",
+"ERS"
+],
+"extra_charges": [
+{
+"code": "BAS",
+"amount": 425.0
+},
+{
+"code": "EBS",
+"amount": 600.0
+},
+{
+"code": "ECS",
+"amount": 2600.0
+},
+{
+"code": "EMS",
+"amount": 238.0,
+"note": "not in freight"
+},
+{
+"code": "ERS",
+"amount": 110.0,
+"note": "not in freight"
+}
+],
+"additionals": [
+{
+"code": "CP2",
+"label": "Captain Peter",
+"amount": 50
+},
+{
+"code": "EXP",
+"label": "Export service",
+"amount": 11
+}
+],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-09-30",
+"remarks": "Freight = BAS+EBS+ECS. Additionals: Captain Peter 50 + Export 11.",
+"source_file": "Maersk contract 3148996 (Quote_2)",
+"carrier": {
+"id": "MAERSK",
+"code": "MAERSK",
+"name": "Maersk A/S",
+"agent": "Maersk India (contract 3148996)",
+"color": "#42B0D5",
+"schedule_url": "https://www.maersk.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "NLRTM",
+"unlocode": "NLRTM",
+"name": "Rotterdam",
+"country": "Netherlands",
+"region": "North Europe"
+}
+},
+{
+"id": "MAERSK-PTLIS-40HR-27",
+"container_type": "40HR",
+"commodity": "Frozen - Fish",
+"currency": "USD",
+"amount": 4210,
+"included_surcharges": [
+"BAS",
+"EBS",
+"ECS"
+],
+"excluded_surcharges": [
+"EMS"
+],
+"extra_charges": [
+{
+"code": "BAS",
+"amount": 1010.0
+},
+{
+"code": "EBS",
+"amount": 600.0
+},
+{
+"code": "ECS",
+"amount": 2600.0
+},
+{
+"code": "EMS",
+"amount": 201.0,
+"note": "not in freight"
+}
+],
+"additionals": [
+{
+"code": "CP2",
+"label": "Captain Peter",
+"amount": 50
+},
+{
+"code": "EXP",
+"label": "Export service",
+"amount": 11
+}
+],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-09-30",
+"remarks": "Freight = BAS+EBS+ECS. Additionals: Captain Peter 50 + Export 11.",
+"source_file": "Maersk contract 3148996 (Quote_2)",
+"carrier": {
+"id": "MAERSK",
+"code": "MAERSK",
+"name": "Maersk A/S",
+"agent": "Maersk India (contract 3148996)",
+"color": "#42B0D5",
+"schedule_url": "https://www.maersk.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "PTLIS",
+"unlocode": "PTLIS",
+"name": "Lisbon",
+"country": "Portugal",
+"region": "North Europe"
+}
+},
+{
+"id": "MAERSK-GBLIV-40HR-28",
+"container_type": "40HR",
+"commodity": "Frozen - Fish",
+"currency": "USD",
+"amount": 5525,
+"included_surcharges": [
+"BAS",
+"EBS",
+"ECS"
+],
+"excluded_surcharges": [
+"ERS"
+],
+"extra_charges": [
+{
+"code": "BAS",
+"amount": 2325.0
+},
+{
+"code": "EBS",
+"amount": 600.0
+},
+{
+"code": "ECS",
+"amount": 2600.0
+},
+{
+"code": "ERS",
+"amount": 110.0,
+"note": "not in freight"
+}
+],
+"additionals": [
+{
+"code": "CP2",
+"label": "Captain Peter",
+"amount": 50
+},
+{
+"code": "EXP",
+"label": "Export service",
+"amount": 11
+}
+],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-09-30",
+"remarks": "Freight = BAS+EBS+ECS. Additionals: Captain Peter 50 + Export 11.",
+"source_file": "Maersk contract 3148996 (Quote_2)",
+"carrier": {
+"id": "MAERSK",
+"code": "MAERSK",
+"name": "Maersk A/S",
+"agent": "Maersk India (contract 3148996)",
+"color": "#42B0D5",
+"schedule_url": "https://www.maersk.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "GBLIV",
+"unlocode": "GBLIV",
+"name": "Liverpool",
+"country": "United Kingdom",
+"region": "North Europe"
+}
+},
+{
+"id": "MAERSK-ITAOI-40HR-29",
+"container_type": "40HR",
+"commodity": "Frozen - Fish",
+"currency": "USD",
+"amount": 4397,
+"included_surcharges": [
+"BAS",
+"EBS",
+"ECS"
+],
+"excluded_surcharges": [
+"EMS"
+],
+"extra_charges": [
+{
+"code": "BAS",
+"amount": 1197.0
+},
+{
+"code": "EBS",
+"amount": 600.0
+},
+{
+"code": "ECS",
+"amount": 2600.0
+},
+{
+"code": "EMS",
+"amount": 201.0,
+"note": "not in freight"
+}
+],
+"additionals": [
+{
+"code": "CP2",
+"label": "Captain Peter",
+"amount": 50
+},
+{
+"code": "EXP",
+"label": "Export service",
+"amount": 11
+}
+],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-09-30",
+"remarks": "Freight = BAS+EBS+ECS. Additionals: Captain Peter 50 + Export 11.",
+"source_file": "Maersk contract 3148996 (Quote_2)",
+"carrier": {
+"id": "MAERSK",
+"code": "MAERSK",
+"name": "Maersk A/S",
+"agent": "Maersk India (contract 3148996)",
+"color": "#42B0D5",
+"schedule_url": "https://www.maersk.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "ITAOI",
+"unlocode": "ITAOI",
+"name": "Ancona",
+"country": "Italy",
+"region": "Mediterranean"
+}
+},
+{
+"id": "MAERSK-MYPKG-40HR-30",
+"container_type": "40HR",
+"commodity": "Frozen - Fish",
+"currency": "USD",
+"amount": 2395,
+"included_surcharges": [
+"BAS",
+"EBS",
+"ECS"
+],
+"excluded_surcharges": [],
+"extra_charges": [
+{
+"code": "BAS",
+"amount": 2095.0
+},
+{
+"code": "EBS",
+"amount": 300.0
+},
+{
+"code": "ECS",
+"amount": 0
+}
+],
+"additionals": [
+{
+"code": "CP2",
+"label": "Captain Peter",
+"amount": 50
+},
+{
+"code": "EXP",
+"label": "Export service",
+"amount": 11
+}
+],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-09-30",
+"remarks": "Freight = BAS+EBS+ECS. Additionals: Captain Peter 50 + Export 11.",
+"source_file": "Maersk contract 3148996 (Quote_2)",
+"carrier": {
+"id": "MAERSK",
+"code": "MAERSK",
+"name": "Maersk A/S",
+"agent": "Maersk India (contract 3148996)",
+"color": "#42B0D5",
+"schedule_url": "https://www.maersk.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "MYPKG",
+"unlocode": "MYPKG",
+"name": "Port Klang",
+"country": "Malaysia",
+"region": "Far East"
+}
+},
+{
+"id": "MAERSK-ESALG-40HR-31",
+"container_type": "40HR",
+"commodity": "Frozen - Seafood",
+"currency": "USD",
+"amount": 3697,
+"included_surcharges": [
+"BAS",
+"EBS",
+"ECS"
+],
+"excluded_surcharges": [
+"EMS"
+],
+"extra_charges": [
+{
+"code": "BAS",
+"amount": 497.0
+},
+{
+"code": "EBS",
+"amount": 600.0
+},
+{
+"code": "ECS",
+"amount": 2600.0
+},
+{
+"code": "EMS",
+"amount": 201.0,
+"note": "not in freight"
+}
+],
+"additionals": [
+{
+"code": "CP2",
+"label": "Captain Peter",
+"amount": 50
+},
+{
+"code": "EXP",
+"label": "Export service",
+"amount": 11
+}
+],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-09-30",
+"remarks": "Freight = BAS+EBS+ECS. Additionals: Captain Peter 50 + Export 11.",
+"source_file": "Maersk contract 3148996 (Quote_2)",
+"carrier": {
+"id": "MAERSK",
+"code": "MAERSK",
+"name": "Maersk A/S",
+"agent": "Maersk India (contract 3148996)",
+"color": "#42B0D5",
+"schedule_url": "https://www.maersk.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "ESALG",
+"unlocode": "ESALG",
+"name": "Algeciras",
+"country": "Spain",
+"region": "Mediterranean"
+}
+},
+{
+"id": "MAERSK-ESBCN-40HR-32",
+"container_type": "40HR",
+"commodity": "Frozen - Fish",
+"currency": "USD",
+"amount": 3697,
+"included_surcharges": [
+"BAS",
+"EBS",
+"ECS"
+],
+"excluded_surcharges": [
+"EMS"
+],
+"extra_charges": [
+{
+"code": "BAS",
+"amount": 497.0
+},
+{
+"code": "EBS",
+"amount": 600.0
+},
+{
+"code": "ECS",
+"amount": 2600.0
+},
+{
+"code": "EMS",
+"amount": 201.0,
+"note": "not in freight"
+}
+],
+"additionals": [
+{
+"code": "CP2",
+"label": "Captain Peter",
+"amount": 50
+},
+{
+"code": "EXP",
+"label": "Export service",
+"amount": 11
+}
+],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-09-30",
+"remarks": "Freight = BAS+EBS+ECS. Additionals: Captain Peter 50 + Export 11.",
+"source_file": "Maersk contract 3148996 (Quote_2)",
+"carrier": {
+"id": "MAERSK",
+"code": "MAERSK",
+"name": "Maersk A/S",
+"agent": "Maersk India (contract 3148996)",
+"color": "#42B0D5",
+"schedule_url": "https://www.maersk.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "ESBCN",
+"unlocode": "ESBCN",
+"name": "Barcelona",
+"country": "Spain",
+"region": "Mediterranean"
+}
+},
+{
+"id": "MAERSK-MYPEN-40HR-33",
+"container_type": "40HR",
+"commodity": "Frozen - Fish",
+"currency": "USD",
+"amount": 2595,
+"included_surcharges": [
+"BAS",
+"EBS",
+"ECS"
+],
+"excluded_surcharges": [],
+"extra_charges": [
+{
+"code": "BAS",
+"amount": 2295.0
+},
+{
+"code": "EBS",
+"amount": 300.0
+},
+{
+"code": "ECS",
+"amount": 0
+}
+],
+"additionals": [
+{
+"code": "CP2",
+"label": "Captain Peter",
+"amount": 50
+},
+{
+"code": "EXP",
+"label": "Export service",
+"amount": 11
+}
+],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-09-30",
+"remarks": "Freight = BAS+EBS+ECS. Additionals: Captain Peter 50 + Export 11.",
+"source_file": "Maersk contract 3148996 (Quote_2)",
+"carrier": {
+"id": "MAERSK",
+"code": "MAERSK",
+"name": "Maersk A/S",
+"agent": "Maersk India (contract 3148996)",
+"color": "#42B0D5",
+"schedule_url": "https://www.maersk.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "MYPEN",
+"unlocode": "MYPEN",
+"name": "Penang",
+"country": "Malaysia",
+"region": "Far East"
+}
+},
+{
+"id": "MAERSK-CNDLC-40HR-34",
+"container_type": "40HR",
+"commodity": "Frozen - Fish",
+"currency": "USD",
+"amount": 2333,
+"included_surcharges": [
+"BAS",
+"EBS",
+"ECS"
+],
+"excluded_surcharges": [],
+"extra_charges": [
+{
+"code": "BAS",
+"amount": 2033.0
+},
+{
+"code": "EBS",
+"amount": 300.0
+},
+{
+"code": "ECS",
+"amount": 0
+}
+],
+"additionals": [
+{
+"code": "CP2",
+"label": "Captain Peter",
+"amount": 50
+},
+{
+"code": "EXP",
+"label": "Export service",
+"amount": 11
+}
+],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-09-30",
+"remarks": "Freight = BAS+EBS+ECS. Additionals: Captain Peter 50 + Export 11.",
+"source_file": "Maersk contract 3148996 (Quote_2)",
+"carrier": {
+"id": "MAERSK",
+"code": "MAERSK",
+"name": "Maersk A/S",
+"agent": "Maersk India (contract 3148996)",
+"color": "#42B0D5",
+"schedule_url": "https://www.maersk.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "CNDLC",
+"unlocode": "CNDLC",
+"name": "Dalian",
+"country": "China",
+"region": "Far East"
+}
+},
+{
+"id": "MAERSK-MACAS-40HR-35",
+"container_type": "40HR",
+"commodity": "Frozen - Fish",
+"currency": "USD",
+"amount": 5410,
+"included_surcharges": [
+"BAS",
+"EBS",
+"ECS"
+],
+"excluded_surcharges": [],
+"extra_charges": [
+{
+"code": "BAS",
+"amount": 2210.0
+},
+{
+"code": "EBS",
+"amount": 600.0
+},
+{
+"code": "ECS",
+"amount": 2600.0
+}
+],
+"additionals": [
+{
+"code": "CP2",
+"label": "Captain Peter",
+"amount": 50
+},
+{
+"code": "EXP",
+"label": "Export service",
+"amount": 11
+}
+],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-09-30",
+"remarks": "Freight = BAS+EBS+ECS. Additionals: Captain Peter 50 + Export 11.",
+"source_file": "Maersk contract 3148996 (Quote_2)",
+"carrier": {
+"id": "MAERSK",
+"code": "MAERSK",
+"name": "Maersk A/S",
+"agent": "Maersk India (contract 3148996)",
+"color": "#42B0D5",
+"schedule_url": "https://www.maersk.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "MACAS",
+"unlocode": "MACAS",
+"name": "Casablanca",
+"country": "Morocco",
+"region": "Mediterranean"
+}
+},
+{
+"id": "MAERSK-CNFOC-40HR-36",
+"container_type": "40HR",
+"commodity": "Frozen - Fish",
+"currency": "USD",
+"amount": 2795,
+"included_surcharges": [
+"BAS",
+"EBS",
+"ECS"
+],
+"excluded_surcharges": [],
+"extra_charges": [
+{
+"code": "BAS",
+"amount": 2495.0
+},
+{
+"code": "EBS",
+"amount": 300.0
+},
+{
+"code": "ECS",
+"amount": 0
+}
+],
+"additionals": [
+{
+"code": "CP2",
+"label": "Captain Peter",
+"amount": 50
+},
+{
+"code": "EXP",
+"label": "Export service",
+"amount": 11
+}
+],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-09-30",
+"remarks": "Freight = BAS+EBS+ECS. Additionals: Captain Peter 50 + Export 11.",
+"source_file": "Maersk contract 3148996 (Quote_2)",
+"carrier": {
+"id": "MAERSK",
+"code": "MAERSK",
+"name": "Maersk A/S",
+"agent": "Maersk India (contract 3148996)",
+"color": "#42B0D5",
+"schedule_url": "https://www.maersk.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "CNFOC",
+"unlocode": "CNFOC",
+"name": "Fuzhou",
+"country": "China",
+"region": "Far East"
+}
+},
+{
+"id": "MAERSK-CNMWI-40HR-37",
+"container_type": "40HR",
+"commodity": "Frozen - Fish",
+"currency": "USD",
+"amount": 2395,
+"included_surcharges": [
+"BAS",
+"EBS",
+"ECS"
+],
+"excluded_surcharges": [],
+"extra_charges": [
+{
+"code": "BAS",
+"amount": 2095.0
+},
+{
+"code": "EBS",
+"amount": 300.0
+},
+{
+"code": "ECS",
+"amount": 0
+}
+],
+"additionals": [
+{
+"code": "CP2",
+"label": "Captain Peter",
+"amount": 50
+},
+{
+"code": "EXP",
+"label": "Export service",
+"amount": 11
+}
+],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-09-30",
+"remarks": "Freight = BAS+EBS+ECS. Additionals: Captain Peter 50 + Export 11.",
+"source_file": "Maersk contract 3148996 (Quote_2)",
+"carrier": {
+"id": "MAERSK",
+"code": "MAERSK",
+"name": "Maersk A/S",
+"agent": "Maersk India (contract 3148996)",
+"color": "#42B0D5",
+"schedule_url": "https://www.maersk.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "CNMWI",
+"unlocode": "CNMWI",
+"name": "Mawei",
+"country": "China",
+"region": "Far East"
+}
+},
+{
+"id": "MAERSK-VNSGN-40HR-38",
+"container_type": "40HR",
+"commodity": "Frozen - Fish",
+"currency": "USD",
+"amount": 2195,
+"included_surcharges": [
+"BAS",
+"EBS",
+"ECS"
+],
+"excluded_surcharges": [],
+"extra_charges": [
+{
+"code": "BAS",
+"amount": 1895.0
+},
+{
+"code": "EBS",
+"amount": 300.0
+},
+{
+"code": "ECS",
+"amount": 0
+}
+],
+"additionals": [
+{
+"code": "CP2",
+"label": "Captain Peter",
+"amount": 50
+},
+{
+"code": "EXP",
+"label": "Export service",
+"amount": 11
+}
+],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-09-30",
+"remarks": "Freight = BAS+EBS+ECS. Additionals: Captain Peter 50 + Export 11.",
+"source_file": "Maersk contract 3148996 (Quote_2)",
+"carrier": {
+"id": "MAERSK",
+"code": "MAERSK",
+"name": "Maersk A/S",
+"agent": "Maersk India (contract 3148996)",
+"color": "#42B0D5",
+"schedule_url": "https://www.maersk.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "VNSGN",
+"unlocode": "VNSGN",
+"name": "Ho Chi Minh",
+"country": "Vietnam",
+"region": "Far East"
+}
+},
+{
+"id": "MAERSK-MVMLE-40HR-39",
+"container_type": "40HR",
+"commodity": "Frozen - Meat",
+"currency": "USD",
+"amount": 3410,
+"included_surcharges": [
+"BAS",
+"EBS",
+"ECS"
+],
+"excluded_surcharges": [],
+"extra_charges": [
+{
+"code": "BAS",
+"amount": 3110.0
+},
+{
+"code": "EBS",
+"amount": 300.0
+},
+{
+"code": "ECS",
+"amount": 0
+}
+],
+"additionals": [
+{
+"code": "CP2",
+"label": "Captain Peter",
+"amount": 50
+},
+{
+"code": "EXP",
+"label": "Export service",
+"amount": 11
+}
+],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-09-30",
+"remarks": "Freight = BAS+EBS+ECS. Additionals: Captain Peter 50 + Export 11.",
+"source_file": "Maersk contract 3148996 (Quote_2)",
+"carrier": {
+"id": "MAERSK",
+"code": "MAERSK",
+"name": "Maersk A/S",
+"agent": "Maersk India (contract 3148996)",
+"color": "#42B0D5",
+"schedule_url": "https://www.maersk.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "MVMLE",
+"unlocode": "MVMLE",
+"name": "Male",
+"country": "Maldives",
+"region": "Indian Subcontinent"
+}
+},
+{
+"id": "MAERSK-VNDAD-40HR-40",
+"container_type": "40HR",
+"commodity": "Frozen - Fish",
+"currency": "USD",
+"amount": 2333,
+"included_surcharges": [
+"BAS",
+"EBS",
+"ECS"
+],
+"excluded_surcharges": [],
+"extra_charges": [
+{
+"code": "BAS",
+"amount": 2033.0
+},
+{
+"code": "EBS",
+"amount": 300.0
+},
+{
+"code": "ECS",
+"amount": 0
+}
+],
+"additionals": [
+{
+"code": "CP2",
+"label": "Captain Peter",
+"amount": 50
+},
+{
+"code": "EXP",
+"label": "Export service",
+"amount": 11
+}
+],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-09-30",
+"remarks": "Freight = BAS+EBS+ECS. Additionals: Captain Peter 50 + Export 11.",
+"source_file": "Maersk contract 3148996 (Quote_2)",
+"carrier": {
+"id": "MAERSK",
+"code": "MAERSK",
+"name": "Maersk A/S",
+"agent": "Maersk India (contract 3148996)",
+"color": "#42B0D5",
+"schedule_url": "https://www.maersk.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "VNDAD",
+"unlocode": "VNDAD",
+"name": "Danang",
+"country": "Vietnam",
+"region": "Far East"
+}
+},
+{
+"id": "MAERSK-OMSLL-40HR-41",
+"container_type": "40HR",
+"commodity": "Frozen - Fish",
+"currency": "USD",
+"amount": 6210,
+"included_surcharges": [
+"BAS",
+"EBS",
+"ECS"
+],
+"excluded_surcharges": [
+"ERS"
+],
+"extra_charges": [
+{
+"code": "BAS",
+"amount": 1710.0
+},
+{
+"code": "EBS",
+"amount": 300.0
+},
+{
+"code": "ECS",
+"amount": 4200.0
+},
+{
+"code": "ERS",
+"amount": 70.0,
+"note": "not in freight"
+}
+],
+"additionals": [
+{
+"code": "CP2",
+"label": "Captain Peter",
+"amount": 50
+},
+{
+"code": "EXP",
+"label": "Export service",
+"amount": 11
+}
+],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-09-30",
+"remarks": "Freight = BAS+EBS+ECS. Additionals: Captain Peter 50 + Export 11.",
+"source_file": "Maersk contract 3148996 (Quote_2)",
+"carrier": {
+"id": "MAERSK",
+"code": "MAERSK",
+"name": "Maersk A/S",
+"agent": "Maersk India (contract 3148996)",
+"color": "#42B0D5",
+"schedule_url": "https://www.maersk.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "OMSLL",
+"unlocode": "OMSLL",
+"name": "Salalah",
+"country": "Oman",
+"region": "Middle East"
+}
+},
+{
+"id": "MAERSK-OMSOH-40HR-42",
+"container_type": "40HR",
+"commodity": "Ch_Food_Ing_Dairy",
+"currency": "USD",
+"amount": 6460,
+"included_surcharges": [
+"BAS",
+"EBS",
+"ECS"
+],
+"excluded_surcharges": [
+"ERS"
+],
+"extra_charges": [
+{
+"code": "BAS",
+"amount": 1960.0
+},
+{
+"code": "EBS",
+"amount": 300.0
+},
+{
+"code": "ECS",
+"amount": 4200.0
+},
+{
+"code": "ERS",
+"amount": 70.0,
+"note": "not in freight"
+}
+],
+"additionals": [
+{
+"code": "CP2",
+"label": "Captain Peter",
+"amount": 50
+},
+{
+"code": "EXP",
+"label": "Export service",
+"amount": 11
+}
+],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-09-30",
+"remarks": "Freight = BAS+EBS+ECS. Additionals: Captain Peter 50 + Export 11.",
+"source_file": "Maersk contract 3148996 (Quote_2)",
+"carrier": {
+"id": "MAERSK",
+"code": "MAERSK",
+"name": "Maersk A/S",
+"agent": "Maersk India (contract 3148996)",
+"color": "#42B0D5",
+"schedule_url": "https://www.maersk.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "OMSOH",
+"unlocode": "OMSOH",
+"name": "Sohar",
+"country": "Oman",
+"region": "Middle East"
+}
+},
+{
+"id": "MAERSK-CNSHA-40HR-43",
+"container_type": "40HR",
+"commodity": "Frozen - Fish",
+"currency": "USD",
+"amount": 2275,
+"included_surcharges": [
+"BAS",
+"EBS",
+"ECS"
+],
+"excluded_surcharges": [],
+"extra_charges": [
+{
+"code": "BAS",
+"amount": 1975.0
+},
+{
+"code": "EBS",
+"amount": 300.0
+},
+{
+"code": "ECS",
+"amount": 0
+}
+],
+"additionals": [
+{
+"code": "CP2",
+"label": "Captain Peter",
+"amount": 50
+},
+{
+"code": "EXP",
+"label": "Export service",
+"amount": 11
+}
+],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-09-30",
+"remarks": "Freight = BAS+EBS+ECS. Additionals: Captain Peter 50 + Export 11.",
+"source_file": "Maersk contract 3148996 (Quote_2)",
+"carrier": {
+"id": "MAERSK",
+"code": "MAERSK",
+"name": "Maersk A/S",
+"agent": "Maersk India (contract 3148996)",
+"color": "#42B0D5",
+"schedule_url": "https://www.maersk.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "CNSHA",
+"unlocode": "CNSHA",
+"name": "Shanghai",
+"country": "China",
+"region": "Far East"
+}
+},
+{
+"id": "MAERSK-CNBHY-40HR-44",
+"container_type": "40HR",
+"commodity": "Frozen - Fish",
+"currency": "USD",
+"amount": 2833,
+"included_surcharges": [
+"BAS",
+"EBS",
+"ECS"
+],
+"excluded_surcharges": [],
+"extra_charges": [
+{
+"code": "BAS",
+"amount": 2533.0
+},
+{
+"code": "EBS",
+"amount": 300.0
+},
+{
+"code": "ECS",
+"amount": 0
+}
+],
+"additionals": [
+{
+"code": "CP2",
+"label": "Captain Peter",
+"amount": 50
+},
+{
+"code": "EXP",
+"label": "Export service",
+"amount": 11
+}
+],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-09-30",
+"remarks": "Freight = BAS+EBS+ECS. Additionals: Captain Peter 50 + Export 11.",
+"source_file": "Maersk contract 3148996 (Quote_2)",
+"carrier": {
+"id": "MAERSK",
+"code": "MAERSK",
+"name": "Maersk A/S",
+"agent": "Maersk India (contract 3148996)",
+"color": "#42B0D5",
+"schedule_url": "https://www.maersk.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "CNBHY",
+"unlocode": "CNBHY",
+"name": "Beihai",
+"country": "China",
+"region": "Far East"
+}
+},
+{
+"id": "MAERSK-ITLIV-40HR-45",
+"container_type": "40HR",
+"commodity": "Frozen - Seafood",
+"currency": "USD",
+"amount": 4397,
+"included_surcharges": [
+"BAS",
+"EBS",
+"ECS"
+],
+"excluded_surcharges": [
+"EMS"
+],
+"extra_charges": [
+{
+"code": "BAS",
+"amount": 1197.0
+},
+{
+"code": "EBS",
+"amount": 600.0
+},
+{
+"code": "ECS",
+"amount": 2600.0
+},
+{
+"code": "EMS",
+"amount": 201.0,
+"note": "not in freight"
+}
+],
+"additionals": [
+{
+"code": "CP2",
+"label": "Captain Peter",
+"amount": 50
+},
+{
+"code": "EXP",
+"label": "Export service",
+"amount": 11
+}
+],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-09-30",
+"remarks": "Freight = BAS+EBS+ECS. Additionals: Captain Peter 50 + Export 11.",
+"source_file": "Maersk contract 3148996 (Quote_2)",
+"carrier": {
+"id": "MAERSK",
+"code": "MAERSK",
+"name": "Maersk A/S",
+"agent": "Maersk India (contract 3148996)",
+"color": "#42B0D5",
+"schedule_url": "https://www.maersk.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "ITLIV",
+"unlocode": "ITLIV",
+"name": "Leghorn (Livorno)",
+"country": "Italy",
+"region": "Mediterranean"
+}
+},
+{
+"id": "MAERSK-CNXMN-40HR-46",
+"container_type": "40HR",
+"commodity": "Frozen - Fish",
+"currency": "USD",
+"amount": 2195,
+"included_surcharges": [
+"BAS",
+"EBS",
+"ECS"
+],
+"excluded_surcharges": [],
+"extra_charges": [
+{
+"code": "BAS",
+"amount": 1895.0
+},
+{
+"code": "EBS",
+"amount": 300.0
+},
+{
+"code": "ECS",
+"amount": 0
+}
+],
+"additionals": [
+{
+"code": "CP2",
+"label": "Captain Peter",
+"amount": 50
+},
+{
+"code": "EXP",
+"label": "Export service",
+"amount": 11
+}
+],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-09-30",
+"remarks": "Freight = BAS+EBS+ECS. Additionals: Captain Peter 50 + Export 11.",
+"source_file": "Maersk contract 3148996 (Quote_2)",
+"carrier": {
+"id": "MAERSK",
+"code": "MAERSK",
+"name": "Maersk A/S",
+"agent": "Maersk India (contract 3148996)",
+"color": "#42B0D5",
+"schedule_url": "https://www.maersk.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "CNXMN",
+"unlocode": "CNXMN",
+"name": "Xiamen",
+"country": "China",
+"region": "Far East"
+}
+},
+{
+"id": "MAERSK-TWKHH-40HR-47",
+"container_type": "40HR",
+"commodity": "Frozen - Fish",
+"currency": "USD",
+"amount": 2195,
+"included_surcharges": [
+"BAS",
+"EBS",
+"ECS"
+],
+"excluded_surcharges": [],
+"extra_charges": [
+{
+"code": "BAS",
+"amount": 1895.0
+},
+{
+"code": "EBS",
+"amount": 300.0
+},
+{
+"code": "ECS",
+"amount": 0
+}
+],
+"additionals": [
+{
+"code": "CP2",
+"label": "Captain Peter",
+"amount": 50
+},
+{
+"code": "EXP",
+"label": "Export service",
+"amount": 11
+}
+],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-09-30",
+"remarks": "Freight = BAS+EBS+ECS. Additionals: Captain Peter 50 + Export 11.",
+"source_file": "Maersk contract 3148996 (Quote_2)",
+"carrier": {
+"id": "MAERSK",
+"code": "MAERSK",
+"name": "Maersk A/S",
+"agent": "Maersk India (contract 3148996)",
+"color": "#42B0D5",
+"schedule_url": "https://www.maersk.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "TWKHH",
+"unlocode": "TWKHH",
+"name": "Kaohsiung",
+"country": "Taiwan",
+"region": "Far East"
+}
+},
+{
+"id": "MAERSK-PLSZZ-40HR-48",
+"container_type": "40HR",
+"commodity": "Frozen - Fish",
+"currency": "USD",
+"amount": 7225,
+"included_surcharges": [
+"BAS",
+"EBS",
+"ECS"
+],
+"excluded_surcharges": [
+"EMS",
+"ERS"
+],
+"extra_charges": [
+{
+"code": "BAS",
+"amount": 4025.0
+},
+{
+"code": "EBS",
+"amount": 600.0
+},
+{
+"code": "ECS",
+"amount": 2600.0
+},
+{
+"code": "EMS",
+"amount": 238.0,
+"note": "not in freight"
+},
+{
+"code": "ERS",
+"amount": 110.0,
+"note": "not in freight"
+}
+],
+"additionals": [
+{
+"code": "CP2",
+"label": "Captain Peter",
+"amount": 50
+},
+{
+"code": "EXP",
+"label": "Export service",
+"amount": 11
+}
+],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-09-30",
+"remarks": "Freight = BAS+EBS+ECS. Additionals: Captain Peter 50 + Export 11.",
+"source_file": "Maersk contract 3148996 (Quote_2)",
+"carrier": {
+"id": "MAERSK",
+"code": "MAERSK",
+"name": "Maersk A/S",
+"agent": "Maersk India (contract 3148996)",
+"color": "#42B0D5",
+"schedule_url": "https://www.maersk.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "PLSZZ",
+"unlocode": "PLSZZ",
+"name": "Szczecin",
+"country": "Poland",
+"region": "North Europe"
+}
+},
+{
+"id": "MAERSK-GBLGP-40HR-49",
+"container_type": "40HR",
+"commodity": "Frozen - Fish",
+"currency": "USD",
+"amount": 3915,
+"included_surcharges": [
+"BAS",
+"EBS",
+"ECS"
+],
+"excluded_surcharges": [
+"ERS"
+],
+"extra_charges": [
+{
+"code": "BAS",
+"amount": 715.0
+},
+{
+"code": "EBS",
+"amount": 600.0
+},
+{
+"code": "ECS",
+"amount": 2600.0
+},
+{
+"code": "ERS",
+"amount": 110.0,
+"note": "not in freight"
+}
+],
+"additionals": [
+{
+"code": "CP2",
+"label": "Captain Peter",
+"amount": 50
+},
+{
+"code": "EXP",
+"label": "Export service",
+"amount": 11
+}
+],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-09-30",
+"remarks": "Freight = BAS+EBS+ECS. Additionals: Captain Peter 50 + Export 11.",
+"source_file": "Maersk contract 3148996 (Quote_2)",
+"carrier": {
+"id": "MAERSK",
+"code": "MAERSK",
+"name": "Maersk A/S",
+"agent": "Maersk India (contract 3148996)",
+"color": "#42B0D5",
+"schedule_url": "https://www.maersk.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "GBLGP",
+"unlocode": "GBLGP",
+"name": "London Gateway",
+"country": "United Kingdom",
+"region": "North Europe"
+}
+},
+{
+"id": "MAERSK-THSGZ-40HR-50",
+"container_type": "40HR",
+"commodity": "Frozen - Fish",
+"currency": "USD",
+"amount": 2533,
+"included_surcharges": [
+"BAS",
+"EBS",
+"ECS"
+],
+"excluded_surcharges": [],
+"extra_charges": [
+{
+"code": "BAS",
+"amount": 2233.0
+},
+{
+"code": "EBS",
+"amount": 300.0
+},
+{
+"code": "ECS",
+"amount": 0
+}
+],
+"additionals": [
+{
+"code": "CP2",
+"label": "Captain Peter",
+"amount": 50
+},
+{
+"code": "EXP",
+"label": "Export service",
+"amount": 11
+}
+],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-09-30",
+"remarks": "Freight = BAS+EBS+ECS. Additionals: Captain Peter 50 + Export 11.",
+"source_file": "Maersk contract 3148996 (Quote_2)",
+"carrier": {
+"id": "MAERSK",
+"code": "MAERSK",
+"name": "Maersk A/S",
+"agent": "Maersk India (contract 3148996)",
+"color": "#42B0D5",
+"schedule_url": "https://www.maersk.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "THSGZ",
+"unlocode": "THSGZ",
+"name": "Songkhla",
+"country": "Thailand",
+"region": "Far East"
+}
+},
+{
+"id": "MAERSK-KRPUS-40HR-51",
+"container_type": "40HR",
+"commodity": "Frozen - Fish",
+"currency": "USD",
+"amount": 2795,
+"included_surcharges": [
+"BAS",
+"EBS",
+"ECS"
+],
+"excluded_surcharges": [],
+"extra_charges": [
+{
+"code": "BAS",
+"amount": 2495.0
+},
+{
+"code": "EBS",
+"amount": 300.0
+},
+{
+"code": "ECS",
+"amount": 0
+}
+],
+"additionals": [
+{
+"code": "CP2",
+"label": "Captain Peter",
+"amount": 50
+},
+{
+"code": "EXP",
+"label": "Export service",
+"amount": 11
+}
+],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-09-30",
+"remarks": "Freight = BAS+EBS+ECS. Additionals: Captain Peter 50 + Export 11.",
+"source_file": "Maersk contract 3148996 (Quote_2)",
+"carrier": {
+"id": "MAERSK",
+"code": "MAERSK",
+"name": "Maersk A/S",
+"agent": "Maersk India (contract 3148996)",
+"color": "#42B0D5",
+"schedule_url": "https://www.maersk.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "KRPUS",
+"unlocode": "KRPUS",
+"name": "Pusan",
+"country": "Korea",
+"region": "Far East"
+}
+},
+{
+"id": "MAERSK-SGSIN-40HR-52",
+"container_type": "40HR",
+"commodity": "Frozen - Fish",
+"currency": "USD",
+"amount": 2795,
+"included_surcharges": [
+"BAS",
+"EBS",
+"ECS"
+],
+"excluded_surcharges": [],
+"extra_charges": [
+{
+"code": "BAS",
+"amount": 2495.0
+},
+{
+"code": "EBS",
+"amount": 300.0
+},
+{
+"code": "ECS",
+"amount": 0
+}
+],
+"additionals": [
+{
+"code": "CP2",
+"label": "Captain Peter",
+"amount": 50
+},
+{
+"code": "EXP",
+"label": "Export service",
+"amount": 11
+}
+],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-09-30",
+"remarks": "Freight = BAS+EBS+ECS. Additionals: Captain Peter 50 + Export 11.",
+"source_file": "Maersk contract 3148996 (Quote_2)",
+"carrier": {
+"id": "MAERSK",
+"code": "MAERSK",
+"name": "Maersk A/S",
+"agent": "Maersk India (contract 3148996)",
+"color": "#42B0D5",
+"schedule_url": "https://www.maersk.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "SGSIN",
+"unlocode": "SGSIN",
+"name": "Singapore",
+"country": "Singapore",
+"region": "Far East"
+}
+},
+{
+"id": "MAERSK-CNTXG-40HR-53",
+"container_type": "40HR",
+"commodity": "Frozen - Fish",
+"currency": "USD",
+"amount": 2533,
+"included_surcharges": [
+"BAS",
+"EBS",
+"ECS"
+],
+"excluded_surcharges": [],
+"extra_charges": [
+{
+"code": "BAS",
+"amount": 2233.0
+},
+{
+"code": "EBS",
+"amount": 300.0
+},
+{
+"code": "ECS",
+"amount": 0
+}
+],
+"additionals": [
+{
+"code": "CP2",
+"label": "Captain Peter",
+"amount": 50
+},
+{
+"code": "EXP",
+"label": "Export service",
+"amount": 11
+}
+],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-09-30",
+"remarks": "Freight = BAS+EBS+ECS. Additionals: Captain Peter 50 + Export 11.",
+"source_file": "Maersk contract 3148996 (Quote_2)",
+"carrier": {
+"id": "MAERSK",
+"code": "MAERSK",
+"name": "Maersk A/S",
+"agent": "Maersk India (contract 3148996)",
+"color": "#42B0D5",
+"schedule_url": "https://www.maersk.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "CNTXG",
+"unlocode": "CNTXG",
+"name": "Xingang",
+"country": "China",
+"region": "Far East"
+}
+},
+{
+"id": "ONE-DKAAL-20RF-54",
+"container_type": "20RF",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 6101,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"HEA",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 5480 + OBS 441x1 + EES 180x1",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "DKAAL",
+"unlocode": "DKAAL",
+"name": "Aalborg",
+"country": "Denmark",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-DKAAL-40HR-55",
+"container_type": "40HR",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 6292,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"HEA",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 5050 + OBS 441x2 + EES 180x2",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "DKAAL",
+"unlocode": "DKAAL",
+"name": "Aalborg",
+"country": "Denmark",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-DKAAR-20RF-56",
+"container_type": "20RF",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 5281,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"HEA",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 4660 + OBS 441x1 + EES 180x1",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "DKAAR",
+"unlocode": "DKAAR",
+"name": "Aarhus",
+"country": "Denmark",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-DKAAR-40HR-57",
+"container_type": "40HR",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 5252,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"HEA",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 4010 + OBS 441x2 + EES 180x2",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "DKAAR",
+"unlocode": "DKAAR",
+"name": "Aarhus",
+"country": "Denmark",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-NOAES-20RF-58",
+"container_type": "20RF",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 5881,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"HEA",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 5260 + OBS 441x1 + EES 180x1",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "NOAES",
+"unlocode": "NOAES",
+"name": "Alesund",
+"country": "Norway",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-NOAES-40HR-59",
+"container_type": "40HR",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 5352,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"HEA",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 4110 + OBS 441x2 + EES 180x2",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "NOAES",
+"unlocode": "NOAES",
+"name": "Alesund",
+"country": "Norway",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-BEANR-20RF-60",
+"container_type": "20RF",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 4531,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"HEA",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 3910 + OBS 441x1 + EES 180x1",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "BEANR",
+"unlocode": "BEANR",
+"name": "Antwerp",
+"country": "Belgium",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-BEANR-40HR-61",
+"container_type": "40HR",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 4752,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"HEA",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 3510 + OBS 441x2 + EES 180x2",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "BEANR",
+"unlocode": "BEANR",
+"name": "Antwerp",
+"country": "Belgium",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-GBBEL-20RF-62",
+"container_type": "20RF",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 5256,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"HEA",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 4635 + OBS 441x1 + EES 180x1",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "GBBEL",
+"unlocode": "GBBEL",
+"name": "Belfast",
+"country": "United Kingdom",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-GBBEL-40HR-63",
+"container_type": "40HR",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 5827,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"HEA",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 4585 + OBS 441x2 + EES 180x2",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "GBBEL",
+"unlocode": "GBBEL",
+"name": "Belfast",
+"country": "United Kingdom",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-ESBIO-20RF-64",
+"container_type": "20RF",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 6791,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 6170 + OBS 441x1 + EES 180x1",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "ESBIO",
+"unlocode": "ESBIO",
+"name": "Bilbao",
+"country": "Spain",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-ESBIO-40HR-65",
+"container_type": "40HR",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 7097,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 5855 + OBS 441x2 + EES 180x2",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "ESBIO",
+"unlocode": "ESBIO",
+"name": "Bilbao",
+"country": "Spain",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-DKCPH-20RF-66",
+"container_type": "20RF",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 5331,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"HEA",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 4710 + OBS 441x1 + EES 180x1",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "DKCPH",
+"unlocode": "DKCPH",
+"name": "Copenhagen",
+"country": "Denmark",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-DKCPH-40HR-67",
+"container_type": "40HR",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 5352,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"HEA",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 4110 + OBS 441x2 + EES 180x2",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "DKCPH",
+"unlocode": "DKCPH",
+"name": "Copenhagen",
+"country": "Denmark",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-IEORK-20RF-68",
+"container_type": "20RF",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 5081,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"HEA",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 4460 + OBS 441x1 + EES 180x1",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "IEORK",
+"unlocode": "IEORK",
+"name": "Cork",
+"country": "Ireland",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-IEORK-40HR-69",
+"container_type": "40HR",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 5152,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"HEA",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 3910 + OBS 441x2 + EES 180x2",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "IEORK",
+"unlocode": "IEORK",
+"name": "Cork",
+"country": "Ireland",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-IEDUB-20RF-70",
+"container_type": "20RF",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 5081,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"HEA",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 4460 + OBS 441x1 + EES 180x1",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "IEDUB",
+"unlocode": "IEDUB",
+"name": "Dublin",
+"country": "Ireland",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-IEDUB-40HR-71",
+"container_type": "40HR",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 5152,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"HEA",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 3910 + OBS 441x2 + EES 180x2",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "IEDUB",
+"unlocode": "IEDUB",
+"name": "Dublin",
+"country": "Ireland",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-DKFRC-20RF-72",
+"container_type": "20RF",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 5331,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"HEA",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 4710 + OBS 441x1 + EES 180x1",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "DKFRC",
+"unlocode": "DKFRC",
+"name": "Fredericia",
+"country": "Denmark",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-DKFRC-40HR-73",
+"container_type": "40HR",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 5352,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"HEA",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 4110 + OBS 441x2 + EES 180x2",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "DKFRC",
+"unlocode": "DKFRC",
+"name": "Fredericia",
+"country": "Denmark",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-NOFRK-20RF-74",
+"container_type": "20RF",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 6081,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"HEA",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 5460 + OBS 441x1 + EES 180x1",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "NOFRK",
+"unlocode": "NOFRK",
+"name": "Fredrikstad",
+"country": "Norway",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-NOFRK-40HR-75",
+"container_type": "40HR",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 6852,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"HEA",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 5610 + OBS 441x2 + EES 180x2",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "NOFRK",
+"unlocode": "NOFRK",
+"name": "Fredrikstad",
+"country": "Norway",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-PLGDN-20RF-76",
+"container_type": "20RF",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 5181,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"HEA",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 4560 + OBS 441x1 + EES 180x1",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "PLGDN",
+"unlocode": "PLGDN",
+"name": "Gdansk",
+"country": "Poland",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-PLGDN-40HR-77",
+"container_type": "40HR",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 4852,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"HEA",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 3610 + OBS 441x2 + EES 180x2",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "PLGDN",
+"unlocode": "PLGDN",
+"name": "Gdansk",
+"country": "Poland",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-PLGDY-20RF-78",
+"container_type": "20RF",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 5181,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"HEA",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 4560 + OBS 441x1 + EES 180x1",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "PLGDY",
+"unlocode": "PLGDY",
+"name": "Gdynia",
+"country": "Poland",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-PLGDY-40HR-79",
+"container_type": "40HR",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 4852,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"HEA",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 3610 + OBS 441x2 + EES 180x2",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "PLGDY",
+"unlocode": "PLGDY",
+"name": "Gdynia",
+"country": "Poland",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-ESGIJ-20RF-80",
+"container_type": "20RF",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 6791,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 6170 + OBS 441x1 + EES 180x1",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "ESGIJ",
+"unlocode": "ESGIJ",
+"name": "Gijon",
+"country": "Spain",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-ESGIJ-40HR-81",
+"container_type": "40HR",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 7097,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 5855 + OBS 441x2 + EES 180x2",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "ESGIJ",
+"unlocode": "ESGIJ",
+"name": "Gijon",
+"country": "Spain",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-SEGOT-20RF-82",
+"container_type": "20RF",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 5131,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"HEA",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 4510 + OBS 441x1 + EES 180x1",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "SEGOT",
+"unlocode": "SEGOT",
+"name": "Gothenburg",
+"country": "Sweden",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-SEGOT-40HR-83",
+"container_type": "40HR",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 5402,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"HEA",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 4160 + OBS 441x2 + EES 180x2",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "SEGOT",
+"unlocode": "SEGOT",
+"name": "Gothenburg",
+"country": "Sweden",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-GBGRG-20RF-84",
+"container_type": "20RF",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 5406,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"HEA",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 4785 + OBS 441x1 + EES 180x1",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "GBGRG",
+"unlocode": "GBGRG",
+"name": "Grangemouth",
+"country": "United Kingdom",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-GBGRG-40HR-85",
+"container_type": "40HR",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 6052,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"HEA",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 4810 + OBS 441x2 + EES 180x2",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "GBGRG",
+"unlocode": "GBGRG",
+"name": "Grangemouth",
+"country": "United Kingdom",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-DEHAM-20RF-86",
+"container_type": "20RF",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 4531,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"HEA",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 3910 + OBS 441x1 + EES 180x1",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "DEHAM",
+"unlocode": "DEHAM",
+"name": "Hamburg",
+"country": "Germany",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-DEHAM-40HR-87",
+"container_type": "40HR",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 4752,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"HEA",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 3510 + OBS 441x2 + EES 180x2",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "DEHAM",
+"unlocode": "DEHAM",
+"name": "Hamburg",
+"country": "Germany",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-SEHEL-20RF-88",
+"container_type": "20RF",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 5131,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"HEA",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 4510 + OBS 441x1 + EES 180x1",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "SEHEL",
+"unlocode": "SEHEL",
+"name": "Helsingborg",
+"country": "Sweden",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-SEHEL-40HR-89",
+"container_type": "40HR",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 5152,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"HEA",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 3910 + OBS 441x2 + EES 180x2",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "SEHEL",
+"unlocode": "SEHEL",
+"name": "Helsingborg",
+"country": "Sweden",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-FIHEL-20RF-90",
+"container_type": "20RF",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 5581,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"HEA",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 4960 + OBS 441x1 + EES 180x1",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "FIHEL",
+"unlocode": "FIHEL",
+"name": "Helsinki",
+"country": "Finland",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-FIHEL-40HR-91",
+"container_type": "40HR",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 5152,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"HEA",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 3910 + OBS 441x2 + EES 180x2",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "FIHEL",
+"unlocode": "FIHEL",
+"name": "Helsinki",
+"country": "Finland",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-GBIMM-20RF-92",
+"container_type": "20RF",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 5281,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"HEA",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 4660 + OBS 441x1 + EES 180x1",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "GBIMM",
+"unlocode": "GBIMM",
+"name": "Immingham",
+"country": "United Kingdom",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-GBIMM-40HR-93",
+"container_type": "40HR",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 5752,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"HEA",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 4510 + OBS 441x2 + EES 180x2",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "GBIMM",
+"unlocode": "GBIMM",
+"name": "Immingham",
+"country": "United Kingdom",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-FIKTK-20RF-94",
+"container_type": "20RF",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 5581,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"HEA",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 4960 + OBS 441x1 + EES 180x1",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "FIKTK",
+"unlocode": "FIKTK",
+"name": "Kotka",
+"country": "Finland",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-FIKTK-40HR-95",
+"container_type": "40HR",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 5652,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"HEA",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 4410 + OBS 441x2 + EES 180x2",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "FIKTK",
+"unlocode": "FIKTK",
+"name": "Kotka",
+"country": "Finland",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-FRLEH-20RF-96",
+"container_type": "20RF",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 4581,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"HEA",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 3960 + OBS 441x1 + EES 180x1",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "FRLEH",
+"unlocode": "FRLEH",
+"name": "Le Havre",
+"country": "France",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-FRLEH-40HR-97",
+"container_type": "40HR",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 4852,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"HEA",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 3610 + OBS 441x2 + EES 180x2",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "FRLEH",
+"unlocode": "FRLEH",
+"name": "Le Havre",
+"country": "France",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-PTLEI-20RF-98",
+"container_type": "20RF",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 5531,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"HEA",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 4910 + OBS 441x1 + EES 180x1",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "PTLEI",
+"unlocode": "PTLEI",
+"name": "Leixoes",
+"country": "Portugal",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-PTLEI-40HR-99",
+"container_type": "40HR",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 6052,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"HEA",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 4810 + OBS 441x2 + EES 180x2",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "PTLEI",
+"unlocode": "PTLEI",
+"name": "Leixoes",
+"country": "Portugal",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-PTLIS-20RF-100",
+"container_type": "20RF",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 5531,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"HEA",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 4910 + OBS 441x1 + EES 180x1",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "PTLIS",
+"unlocode": "PTLIS",
+"name": "Lisbon",
+"country": "Portugal",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-PTLIS-40HR-101",
+"container_type": "40HR",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 5152,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"HEA",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 3910 + OBS 441x2 + EES 180x2",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "PTLIS",
+"unlocode": "PTLIS",
+"name": "Lisbon",
+"country": "Portugal",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-NOOSL-20RF-102",
+"container_type": "20RF",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 5931,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"HEA",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 5310 + OBS 441x1 + EES 180x1",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "NOOSL",
+"unlocode": "NOOSL",
+"name": "Oslo",
+"country": "Norway",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-NOOSL-40HR-103",
+"container_type": "40HR",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 5652,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"HEA",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 4410 + OBS 441x2 + EES 180x2",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "NOOSL",
+"unlocode": "NOOSL",
+"name": "Oslo",
+"country": "Norway",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-FIRAU-20RF-104",
+"container_type": "20RF",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 5581,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"HEA",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 4960 + OBS 441x1 + EES 180x1",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "FIRAU",
+"unlocode": "FIRAU",
+"name": "Rauma",
+"country": "Finland",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-FIRAU-40HR-105",
+"container_type": "40HR",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 5652,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"HEA",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 4410 + OBS 441x2 + EES 180x2",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "FIRAU",
+"unlocode": "FIRAU",
+"name": "Rauma",
+"country": "Finland",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-NLRTM-20RF-106",
+"container_type": "20RF",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 4531,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"HEA",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 3910 + OBS 441x1 + EES 180x1",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "NLRTM",
+"unlocode": "NLRTM",
+"name": "Rotterdam",
+"country": "Netherlands",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-NLRTM-40HR-107",
+"container_type": "40HR",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 4752,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"HEA",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 3510 + OBS 441x2 + EES 180x2",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "NLRTM",
+"unlocode": "NLRTM",
+"name": "Rotterdam",
+"country": "Netherlands",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-GBSSH-20RF-108",
+"container_type": "20RF",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 4881,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"HEA",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 4260 + OBS 441x1 + EES 180x1",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "GBSSH",
+"unlocode": "GBSSH",
+"name": "South Shields",
+"country": "United Kingdom",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-GBSSH-40HR-109",
+"container_type": "40HR",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 5352,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"HEA",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 4110 + OBS 441x2 + EES 180x2",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "GBSSH",
+"unlocode": "GBSSH",
+"name": "South Shields",
+"country": "United Kingdom",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-GBSOU-20RF-110",
+"container_type": "20RF",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 4531,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"HEA",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 3910 + OBS 441x1 + EES 180x1",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "GBSOU",
+"unlocode": "GBSOU",
+"name": "Southampton",
+"country": "United Kingdom",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-GBSOU-40HR-111",
+"container_type": "40HR",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 4752,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"HEA",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 3510 + OBS 441x2 + EES 180x2",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "GBSOU",
+"unlocode": "GBSOU",
+"name": "Southampton",
+"country": "United Kingdom",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-EETLL-20RF-112",
+"container_type": "20RF",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 5681,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"HEA",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 5060 + OBS 441x1 + EES 180x1",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "EETLL",
+"unlocode": "EETLL",
+"name": "Tallinn",
+"country": "Estonia",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-EETLL-40HR-113",
+"container_type": "40HR",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 5652,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"HEA",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 4410 + OBS 441x2 + EES 180x2",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "EETLL",
+"unlocode": "EETLL",
+"name": "Tallinn",
+"country": "Estonia",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-GBTEE-20RF-114",
+"container_type": "20RF",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 5406,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"HEA",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 4785 + OBS 441x1 + EES 180x1",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "GBTEE",
+"unlocode": "GBTEE",
+"name": "Teesport",
+"country": "United Kingdom",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-GBTEE-40HR-115",
+"container_type": "40HR",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 6052,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"HEA",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 4810 + OBS 441x2 + EES 180x2",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "GBTEE",
+"unlocode": "GBTEE",
+"name": "Teesport",
+"country": "United Kingdom",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-ESVGO-20RF-116",
+"container_type": "20RF",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 6791,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 6170 + OBS 441x1 + EES 180x1",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "ESVGO",
+"unlocode": "ESVGO",
+"name": "Vigo",
+"country": "Spain",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-ESVGO-40HR-117",
+"container_type": "40HR",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 7097,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 5855 + OBS 441x2 + EES 180x2",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "ESVGO",
+"unlocode": "ESVGO",
+"name": "Vigo",
+"country": "Spain",
+"region": "North Europe"
+}
+},
+{
+"id": "ONE-ILASH-20RF-118",
+"container_type": "20RF",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 5263,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"MBS",
+"OBS"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 4820 + OBS 443x1 (EES n/a)",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "ILASH",
+"unlocode": "ILASH",
+"name": "Ashdod",
+"country": "Israel",
+"region": "Mediterranean"
+}
+},
+{
+"id": "ONE-ILASH-40HR-119",
+"container_type": "40HR",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 5041,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"MBS",
+"OBS"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 4155 + OBS 443x2 (EES n/a)",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "ILASH",
+"unlocode": "ILASH",
+"name": "Ashdod",
+"country": "Israel",
+"region": "Mediterranean"
+}
+},
+{
+"id": "ONE-ESBCN-20RF-120",
+"container_type": "20RF",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 5417,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 4620 + OBS 443x1 + EES 354x1",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "ESBCN",
+"unlocode": "ESBCN",
+"name": "Barcelona",
+"country": "Spain",
+"region": "Mediterranean"
+}
+},
+{
+"id": "ONE-ESBCN-40HR-121",
+"container_type": "40HR",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 5349,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 3755 + OBS 443x2 + EES 354x2",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "ESBCN",
+"unlocode": "ESBCN",
+"name": "Barcelona",
+"country": "Spain",
+"region": "Mediterranean"
+}
+},
+{
+"id": "ONE-EGDAM-20RF-122",
+"container_type": "20RF",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 5063,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"MBS",
+"OBS"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 4620 + OBS 443x1 (EES n/a)",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "EGDAM",
+"unlocode": "EGDAM",
+"name": "Damietta",
+"country": "Egypt",
+"region": "Mediterranean"
+}
+},
+{
+"id": "ONE-EGDAM-40HR-123",
+"container_type": "40HR",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 4641,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"MBS",
+"OBS"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 3755 + OBS 443x2 (EES n/a)",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "EGDAM",
+"unlocode": "EGDAM",
+"name": "Damietta",
+"country": "Egypt",
+"region": "Mediterranean"
+}
+},
+{
+"id": "ONE-FRFOS-20RF-124",
+"container_type": "20RF",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 5417,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 4620 + OBS 443x1 + EES 354x1",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "FRFOS",
+"unlocode": "FRFOS",
+"name": "Fos-Sur-Mer",
+"country": "France",
+"region": "Mediterranean"
+}
+},
+{
+"id": "ONE-FRFOS-40HR-125",
+"container_type": "40HR",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 5349,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 3755 + OBS 443x2 + EES 354x2",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "FRFOS",
+"unlocode": "FRFOS",
+"name": "Fos-Sur-Mer",
+"country": "France",
+"region": "Mediterranean"
+}
+},
+{
+"id": "ONE-ITGOA-20RF-126",
+"container_type": "20RF",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 5417,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 4620 + OBS 443x1 + EES 354x1",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "ITGOA",
+"unlocode": "ITGOA",
+"name": "Genoa",
+"country": "Italy",
+"region": "Mediterranean"
+}
+},
+{
+"id": "ONE-ITGOA-40HR-127",
+"container_type": "40HR",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 5349,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 3755 + OBS 443x2 + EES 354x2",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "ITGOA",
+"unlocode": "ITGOA",
+"name": "Genoa",
+"country": "Italy",
+"region": "Mediterranean"
+}
+},
+{
+"id": "ONE-ILHFA-20RF-128",
+"container_type": "20RF",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 5263,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"MBS",
+"OBS"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 4820 + OBS 443x1 (EES n/a)",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "ILHFA",
+"unlocode": "ILHFA",
+"name": "Haifa",
+"country": "Israel",
+"region": "Mediterranean"
+}
+},
+{
+"id": "ONE-ILHFA-40HR-129",
+"container_type": "40HR",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 5041,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"MBS",
+"OBS"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 4155 + OBS 443x2 (EES n/a)",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "ILHFA",
+"unlocode": "ILHFA",
+"name": "Haifa",
+"country": "Israel",
+"region": "Mediterranean"
+}
+},
+{
+"id": "ONE-GRPIR-20RF-130",
+"container_type": "20RF",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 5417,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 4620 + OBS 443x1 + EES 354x1",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "GRPIR",
+"unlocode": "GRPIR",
+"name": "Piraeus",
+"country": "Greece",
+"region": "Mediterranean"
+}
+},
+{
+"id": "ONE-GRPIR-40HR-131",
+"container_type": "40HR",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 5349,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 3755 + OBS 443x2 + EES 354x2",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "GRPIR",
+"unlocode": "GRPIR",
+"name": "Piraeus",
+"country": "Greece",
+"region": "Mediterranean"
+}
+},
+{
+"id": "ONE-ESVLC-20RF-132",
+"container_type": "20RF",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 5417,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 4620 + OBS 443x1 + EES 354x1",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "ESVLC",
+"unlocode": "ESVLC",
+"name": "Valencia",
+"country": "Spain",
+"region": "Mediterranean"
+}
+},
+{
+"id": "ONE-ESVLC-40HR-133",
+"container_type": "40HR",
+"commodity": "FAK",
+"currency": "USD",
+"amount": 5349,
+"included_surcharges": [
+"CAF",
+"CSS",
+"EFS",
+"MBS",
+"OBS",
+"EES"
+],
+"excluded_surcharges": [
+"ESD"
+],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-07-01",
+"valid_to": "2026-07-07",
+"remarks": "All-in = base OFT 3755 + OBS 443x2 + EES 354x2",
+"source_file": "ONE Europe+Med reefer Jul 2026",
+"carrier": {
+"id": "ONE",
+"code": "ONE",
+"name": "Ocean Network Express",
+"agent": null,
+"color": "#BE0028",
+"schedule_url": "https://ecomm.one-line.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "ESVLC",
+"unlocode": "ESVLC",
+"name": "Valencia",
+"country": "Spain",
+"region": "Mediterranean"
+}
+},
+{
+"id": "WHL-THBKK-40HR-134",
+"container_type": "40HR",
+"commodity": "Reefer",
+"currency": "USD",
+"amount": 1400,
+"included_surcharges": [],
+"excluded_surcharges": [],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-06-01",
+"valid_to": "2026-06-30",
+"remarks": null,
+"source_file": "Wan Hai Far East reefer rates (email fwd 25-Jun-2026)",
+"carrier": {
+"id": "WHL",
+"code": "WHL",
+"name": "Wan Hai Lines",
+"agent": "Omega Shipping Agencies / Abrao Group (Cochin)",
+"color": "#003DA5",
+"schedule_url": "https://www.wanhai.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "THBKK",
+"unlocode": "THBKK",
+"name": "Bangkok",
+"country": "Thailand",
+"region": "Far East"
+}
+},
+{
+"id": "WHL-THLCH-40HR-135",
+"container_type": "40HR",
+"commodity": "Reefer",
+"currency": "USD",
+"amount": 1400,
+"included_surcharges": [],
+"excluded_surcharges": [],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-06-01",
+"valid_to": "2026-06-30",
+"remarks": null,
+"source_file": "Wan Hai Far East reefer rates (email fwd 25-Jun-2026)",
+"carrier": {
+"id": "WHL",
+"code": "WHL",
+"name": "Wan Hai Lines",
+"agent": "Omega Shipping Agencies / Abrao Group (Cochin)",
+"color": "#003DA5",
+"schedule_url": "https://www.wanhai.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "THLCH",
+"unlocode": "THLCH",
+"name": "Laem Chabang",
+"country": "Thailand",
+"region": "Far East"
+}
+},
+{
+"id": "WHL-THLKR-40HR-136",
+"container_type": "40HR",
+"commodity": "Reefer",
+"currency": "USD",
+"amount": 1400,
+"included_surcharges": [],
+"excluded_surcharges": [],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-06-01",
+"valid_to": "2026-06-30",
+"remarks": null,
+"source_file": "Wan Hai Far East reefer rates (email fwd 25-Jun-2026)",
+"carrier": {
+"id": "WHL",
+"code": "WHL",
+"name": "Wan Hai Lines",
+"agent": "Omega Shipping Agencies / Abrao Group (Cochin)",
+"color": "#003DA5",
+"schedule_url": "https://www.wanhai.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "THLKR",
+"unlocode": "THLKR",
+"name": "Lat Krabang",
+"country": "Thailand",
+"region": "Far East"
+}
+},
+{
+"id": "WHL-VNSGN-40HR-137",
+"container_type": "40HR",
+"commodity": "Reefer",
+"currency": "USD",
+"amount": 1300,
+"included_surcharges": [],
+"excluded_surcharges": [],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-06-01",
+"valid_to": "2026-06-30",
+"remarks": null,
+"source_file": "Wan Hai Far East reefer rates (email fwd 25-Jun-2026)",
+"carrier": {
+"id": "WHL",
+"code": "WHL",
+"name": "Wan Hai Lines",
+"agent": "Omega Shipping Agencies / Abrao Group (Cochin)",
+"color": "#003DA5",
+"schedule_url": "https://www.wanhai.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "VNSGN",
+"unlocode": "VNSGN",
+"name": "Ho Chi Minh",
+"country": "Vietnam",
+"region": "Far East"
+}
+},
+{
+"id": "WHL-VNDAD-40HR-138",
+"container_type": "40HR",
+"commodity": "Reefer",
+"currency": "USD",
+"amount": 1900,
+"included_surcharges": [],
+"excluded_surcharges": [],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-06-01",
+"valid_to": "2026-06-30",
+"remarks": null,
+"source_file": "Wan Hai Far East reefer rates (email fwd 25-Jun-2026)",
+"carrier": {
+"id": "WHL",
+"code": "WHL",
+"name": "Wan Hai Lines",
+"agent": "Omega Shipping Agencies / Abrao Group (Cochin)",
+"color": "#003DA5",
+"schedule_url": "https://www.wanhai.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "VNDAD",
+"unlocode": "VNDAD",
+"name": "Danang",
+"country": "Vietnam",
+"region": "Far East"
+}
+},
+{
+"id": "WHL-VNHPH-40HR-139",
+"container_type": "40HR",
+"commodity": "Reefer",
+"currency": "USD",
+"amount": 1300,
+"included_surcharges": [],
+"excluded_surcharges": [],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-06-01",
+"valid_to": "2026-06-30",
+"remarks": null,
+"source_file": "Wan Hai Far East reefer rates (email fwd 25-Jun-2026)",
+"carrier": {
+"id": "WHL",
+"code": "WHL",
+"name": "Wan Hai Lines",
+"agent": "Omega Shipping Agencies / Abrao Group (Cochin)",
+"color": "#003DA5",
+"schedule_url": "https://www.wanhai.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "VNHPH",
+"unlocode": "VNHPH",
+"name": "Haiphong",
+"country": "Vietnam",
+"region": "Far East"
+}
+},
+{
+"id": "WHL-CNSHA-40HR-140",
+"container_type": "40HR",
+"commodity": "Reefer",
+"currency": "USD",
+"amount": 1300,
+"included_surcharges": [],
+"excluded_surcharges": [],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-06-01",
+"valid_to": "2026-06-30",
+"remarks": null,
+"source_file": "Wan Hai Far East reefer rates (email fwd 25-Jun-2026)",
+"carrier": {
+"id": "WHL",
+"code": "WHL",
+"name": "Wan Hai Lines",
+"agent": "Omega Shipping Agencies / Abrao Group (Cochin)",
+"color": "#003DA5",
+"schedule_url": "https://www.wanhai.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "CNSHA",
+"unlocode": "CNSHA",
+"name": "Shanghai",
+"country": "China",
+"region": "Far East"
+}
+},
+{
+"id": "WHL-CNZHA-40HR-141",
+"container_type": "40HR",
+"commodity": "Reefer",
+"currency": "USD",
+"amount": 1400,
+"included_surcharges": [],
+"excluded_surcharges": [],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-06-01",
+"valid_to": "2026-06-30",
+"remarks": null,
+"source_file": "Wan Hai Far East reefer rates (email fwd 25-Jun-2026)",
+"carrier": {
+"id": "WHL",
+"code": "WHL",
+"name": "Wan Hai Lines",
+"agent": "Omega Shipping Agencies / Abrao Group (Cochin)",
+"color": "#003DA5",
+"schedule_url": "https://www.wanhai.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "CNZHA",
+"unlocode": "CNZHA",
+"name": "Zhanjiang",
+"country": "China",
+"region": "Far East"
+}
+},
+{
+"id": "WHL-CNTAO-40HR-142",
+"container_type": "40HR",
+"commodity": "Reefer",
+"currency": "USD",
+"amount": 1300,
+"included_surcharges": [],
+"excluded_surcharges": [],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-06-01",
+"valid_to": "2026-06-30",
+"remarks": null,
+"source_file": "Wan Hai Far East reefer rates (email fwd 25-Jun-2026)",
+"carrier": {
+"id": "WHL",
+"code": "WHL",
+"name": "Wan Hai Lines",
+"agent": "Omega Shipping Agencies / Abrao Group (Cochin)",
+"color": "#003DA5",
+"schedule_url": "https://www.wanhai.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "CNTAO",
+"unlocode": "CNTAO",
+"name": "Qingdao",
+"country": "China",
+"region": "Far East"
+}
+},
+{
+"id": "WHL-CNNGB-40HR-143",
+"container_type": "40HR",
+"commodity": "Reefer",
+"currency": "USD",
+"amount": 1300,
+"included_surcharges": [],
+"excluded_surcharges": [],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-06-01",
+"valid_to": "2026-06-30",
+"remarks": null,
+"source_file": "Wan Hai Far East reefer rates (email fwd 25-Jun-2026)",
+"carrier": {
+"id": "WHL",
+"code": "WHL",
+"name": "Wan Hai Lines",
+"agent": "Omega Shipping Agencies / Abrao Group (Cochin)",
+"color": "#003DA5",
+"schedule_url": "https://www.wanhai.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "CNNGB",
+"unlocode": "CNNGB",
+"name": "Ningbo",
+"country": "China",
+"region": "Far East"
+}
+},
+{
+"id": "WHL-CNBHY-40HR-144",
+"container_type": "40HR",
+"commodity": "Reefer",
+"currency": "USD",
+"amount": 1850,
+"included_surcharges": [],
+"excluded_surcharges": [],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-06-01",
+"valid_to": "2026-06-30",
+"remarks": null,
+"source_file": "Wan Hai Far East reefer rates (email fwd 25-Jun-2026)",
+"carrier": {
+"id": "WHL",
+"code": "WHL",
+"name": "Wan Hai Lines",
+"agent": "Omega Shipping Agencies / Abrao Group (Cochin)",
+"color": "#003DA5",
+"schedule_url": "https://www.wanhai.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "CNBHY",
+"unlocode": "CNBHY",
+"name": "Beihai",
+"country": "China",
+"region": "Far East"
+}
+},
+{
+"id": "WHL-CNFOC-40HR-145",
+"container_type": "40HR",
+"commodity": "Reefer",
+"currency": "USD",
+"amount": 1600,
+"included_surcharges": [],
+"excluded_surcharges": [],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-06-01",
+"valid_to": "2026-06-30",
+"remarks": null,
+"source_file": "Wan Hai Far East reefer rates (email fwd 25-Jun-2026)",
+"carrier": {
+"id": "WHL",
+"code": "WHL",
+"name": "Wan Hai Lines",
+"agent": "Omega Shipping Agencies / Abrao Group (Cochin)",
+"color": "#003DA5",
+"schedule_url": "https://www.wanhai.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "CNFOC",
+"unlocode": "CNFOC",
+"name": "Fuzhou",
+"country": "China",
+"region": "Far East"
+}
+},
+{
+"id": "WHL-CNTXG-40HR-146",
+"container_type": "40HR",
+"commodity": "Reefer",
+"currency": "USD",
+"amount": 1700,
+"included_surcharges": [],
+"excluded_surcharges": [],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-06-01",
+"valid_to": "2026-06-30",
+"remarks": null,
+"source_file": "Wan Hai Far East reefer rates (email fwd 25-Jun-2026)",
+"carrier": {
+"id": "WHL",
+"code": "WHL",
+"name": "Wan Hai Lines",
+"agent": "Omega Shipping Agencies / Abrao Group (Cochin)",
+"color": "#003DA5",
+"schedule_url": "https://www.wanhai.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "CNTXG",
+"unlocode": "CNTXG",
+"name": "Xingang",
+"country": "China",
+"region": "Far East"
+}
+},
+{
+"id": "WHL-CNXMN-40HR-147",
+"container_type": "40HR",
+"commodity": "Reefer",
+"currency": "USD",
+"amount": 1400,
+"included_surcharges": [],
+"excluded_surcharges": [],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-06-01",
+"valid_to": "2026-06-30",
+"remarks": null,
+"source_file": "Wan Hai Far East reefer rates (email fwd 25-Jun-2026)",
+"carrier": {
+"id": "WHL",
+"code": "WHL",
+"name": "Wan Hai Lines",
+"agent": "Omega Shipping Agencies / Abrao Group (Cochin)",
+"color": "#003DA5",
+"schedule_url": "https://www.wanhai.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "CNXMN",
+"unlocode": "CNXMN",
+"name": "Xiamen",
+"country": "China",
+"region": "Far East"
+}
+},
+{
+"id": "WHL-CNDLC-40HR-148",
+"container_type": "40HR",
+"commodity": "Reefer",
+"currency": "USD",
+"amount": 1800,
+"included_surcharges": [],
+"excluded_surcharges": [],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-06-01",
+"valid_to": "2026-06-30",
+"remarks": null,
+"source_file": "Wan Hai Far East reefer rates (email fwd 25-Jun-2026)",
+"carrier": {
+"id": "WHL",
+"code": "WHL",
+"name": "Wan Hai Lines",
+"agent": "Omega Shipping Agencies / Abrao Group (Cochin)",
+"color": "#003DA5",
+"schedule_url": "https://www.wanhai.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "CNDLC",
+"unlocode": "CNDLC",
+"name": "Dalian",
+"country": "China",
+"region": "Far East"
+}
+},
+{
+"id": "WHL-JPTYO-40HR-149",
+"container_type": "40HR",
+"commodity": "Reefer",
+"currency": "USD",
+"amount": 1300,
+"included_surcharges": [],
+"excluded_surcharges": [],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-06-01",
+"valid_to": "2026-06-30",
+"remarks": null,
+"source_file": "Wan Hai Far East reefer rates (email fwd 25-Jun-2026)",
+"carrier": {
+"id": "WHL",
+"code": "WHL",
+"name": "Wan Hai Lines",
+"agent": "Omega Shipping Agencies / Abrao Group (Cochin)",
+"color": "#003DA5",
+"schedule_url": "https://www.wanhai.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "JPTYO",
+"unlocode": "JPTYO",
+"name": "Tokyo",
+"country": "Japan",
+"region": "Far East"
+}
+},
+{
+"id": "WHL-JPNGO-40HR-150",
+"container_type": "40HR",
+"commodity": "Reefer",
+"currency": "USD",
+"amount": 1300,
+"included_surcharges": [],
+"excluded_surcharges": [],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-06-01",
+"valid_to": "2026-06-30",
+"remarks": null,
+"source_file": "Wan Hai Far East reefer rates (email fwd 25-Jun-2026)",
+"carrier": {
+"id": "WHL",
+"code": "WHL",
+"name": "Wan Hai Lines",
+"agent": "Omega Shipping Agencies / Abrao Group (Cochin)",
+"color": "#003DA5",
+"schedule_url": "https://www.wanhai.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "JPNGO",
+"unlocode": "JPNGO",
+"name": "Nagoya",
+"country": "Japan",
+"region": "Far East"
+}
+},
+{
+"id": "WHL-JPUKB-40HR-151",
+"container_type": "40HR",
+"commodity": "Reefer",
+"currency": "USD",
+"amount": 1300,
+"included_surcharges": [],
+"excluded_surcharges": [],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-06-01",
+"valid_to": "2026-06-30",
+"remarks": null,
+"source_file": "Wan Hai Far East reefer rates (email fwd 25-Jun-2026)",
+"carrier": {
+"id": "WHL",
+"code": "WHL",
+"name": "Wan Hai Lines",
+"agent": "Omega Shipping Agencies / Abrao Group (Cochin)",
+"color": "#003DA5",
+"schedule_url": "https://www.wanhai.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "JPUKB",
+"unlocode": "JPUKB",
+"name": "Kobe",
+"country": "Japan",
+"region": "Far East"
+}
+},
+{
+"id": "WHL-JPOSA-40HR-152",
+"container_type": "40HR",
+"commodity": "Reefer",
+"currency": "USD",
+"amount": 1300,
+"included_surcharges": [],
+"excluded_surcharges": [],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-06-01",
+"valid_to": "2026-06-30",
+"remarks": null,
+"source_file": "Wan Hai Far East reefer rates (email fwd 25-Jun-2026)",
+"carrier": {
+"id": "WHL",
+"code": "WHL",
+"name": "Wan Hai Lines",
+"agent": "Omega Shipping Agencies / Abrao Group (Cochin)",
+"color": "#003DA5",
+"schedule_url": "https://www.wanhai.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "JPOSA",
+"unlocode": "JPOSA",
+"name": "Osaka",
+"country": "Japan",
+"region": "Far East"
+}
+},
+{
+"id": "WHL-JPSDJ-40HR-153",
+"container_type": "40HR",
+"commodity": "Reefer",
+"currency": "USD",
+"amount": 3200,
+"included_surcharges": [],
+"excluded_surcharges": [],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-06-01",
+"valid_to": "2026-06-30",
+"remarks": null,
+"source_file": "Wan Hai Far East reefer rates (email fwd 25-Jun-2026)",
+"carrier": {
+"id": "WHL",
+"code": "WHL",
+"name": "Wan Hai Lines",
+"agent": "Omega Shipping Agencies / Abrao Group (Cochin)",
+"color": "#003DA5",
+"schedule_url": "https://www.wanhai.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "JPSDJ",
+"unlocode": "JPSDJ",
+"name": "Sendai",
+"country": "Japan",
+"region": "Far East"
+}
+},
+{
+"id": "WHL-TWKHH-40HR-154",
+"container_type": "40HR",
+"commodity": "Reefer",
+"currency": "USD",
+"amount": 1350,
+"included_surcharges": [],
+"excluded_surcharges": [],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-06-01",
+"valid_to": "2026-06-30",
+"remarks": null,
+"source_file": "Wan Hai Far East reefer rates (email fwd 25-Jun-2026)",
+"carrier": {
+"id": "WHL",
+"code": "WHL",
+"name": "Wan Hai Lines",
+"agent": "Omega Shipping Agencies / Abrao Group (Cochin)",
+"color": "#003DA5",
+"schedule_url": "https://www.wanhai.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "TWKHH",
+"unlocode": "TWKHH",
+"name": "Kaohsiung",
+"country": "Taiwan",
+"region": "Far East"
+}
+},
+{
+"id": "WHL-TWKEL-40HR-155",
+"container_type": "40HR",
+"commodity": "Reefer",
+"currency": "USD",
+"amount": 1700,
+"included_surcharges": [],
+"excluded_surcharges": [],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-06-01",
+"valid_to": "2026-06-30",
+"remarks": null,
+"source_file": "Wan Hai Far East reefer rates (email fwd 25-Jun-2026)",
+"carrier": {
+"id": "WHL",
+"code": "WHL",
+"name": "Wan Hai Lines",
+"agent": "Omega Shipping Agencies / Abrao Group (Cochin)",
+"color": "#003DA5",
+"schedule_url": "https://www.wanhai.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "TWKEL",
+"unlocode": "TWKEL",
+"name": "Keelung",
+"country": "Taiwan",
+"region": "Far East"
+}
+},
+{
+"id": "WHL-MYPKG-40HR-156",
+"container_type": "40HR",
+"commodity": "Reefer",
+"currency": "USD",
+"amount": 1050,
+"included_surcharges": [],
+"excluded_surcharges": [],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-06-01",
+"valid_to": "2026-06-30",
+"remarks": null,
+"source_file": "Wan Hai Far East reefer rates (email fwd 25-Jun-2026)",
+"carrier": {
+"id": "WHL",
+"code": "WHL",
+"name": "Wan Hai Lines",
+"agent": "Omega Shipping Agencies / Abrao Group (Cochin)",
+"color": "#003DA5",
+"schedule_url": "https://www.wanhai.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "MYPKG",
+"unlocode": "MYPKG",
+"name": "Port Klang",
+"country": "Malaysia",
+"region": "Far East"
+}
+},
+{
+"id": "WHL-MYPEN-40HR-157",
+"container_type": "40HR",
+"commodity": "Reefer",
+"currency": "USD",
+"amount": 1500,
+"included_surcharges": [],
+"excluded_surcharges": [],
+"extra_charges": [],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-06-01",
+"valid_to": "2026-06-30",
+"remarks": null,
+"source_file": "Wan Hai Far East reefer rates (email fwd 25-Jun-2026)",
+"carrier": {
+"id": "WHL",
+"code": "WHL",
+"name": "Wan Hai Lines",
+"agent": "Omega Shipping Agencies / Abrao Group (Cochin)",
+"color": "#003DA5",
+"schedule_url": "https://www.wanhai.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "MYPEN",
+"unlocode": "MYPEN",
+"name": "Penang",
+"country": "Malaysia",
+"region": "Far East"
+}
+},
+{
+"id": "WHL-USLAX-40HR-158",
+"container_type": "40HR",
+"commodity": "Frozen Fish",
+"currency": "USD",
+"amount": 4000,
+"included_surcharges": [
+"WBS"
+],
+"excluded_surcharges": [],
+"extra_charges": [
+{
+"code": "MTF",
+"label": "Manifest transmission fee",
+"amount": "USD 30/BL"
+}
+],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-06-03",
+"valid_to": "2026-06-30",
+"remarks": null,
+"source_file": "Wan Hai US rates email (Omega) 03-Jun-2026",
+"carrier": {
+"id": "WHL",
+"code": "WHL",
+"name": "Wan Hai Lines",
+"agent": "Omega Shipping Agencies / Abrao Group (Cochin)",
+"color": "#003DA5",
+"schedule_url": "https://www.wanhai.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "USLAX",
+"unlocode": "USLAX",
+"name": "Los Angeles",
+"country": "United States",
+"region": "US West Coast"
+}
+},
+{
+"id": "WHL-USOAK-40HR-159",
+"container_type": "40HR",
+"commodity": "Frozen Fish",
+"currency": "USD",
+"amount": 4000,
+"included_surcharges": [
+"WBS"
+],
+"excluded_surcharges": [],
+"extra_charges": [
+{
+"code": "MTF",
+"label": "Manifest transmission fee",
+"amount": "USD 30/BL"
+}
+],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-06-03",
+"valid_to": "2026-06-30",
+"remarks": null,
+"source_file": "Wan Hai US rates email (Omega) 03-Jun-2026",
+"carrier": {
+"id": "WHL",
+"code": "WHL",
+"name": "Wan Hai Lines",
+"agent": "Omega Shipping Agencies / Abrao Group (Cochin)",
+"color": "#003DA5",
+"schedule_url": "https://www.wanhai.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "USOAK",
+"unlocode": "USOAK",
+"name": "Oakland",
+"country": "United States",
+"region": "US West Coast"
+}
+},
+{
+"id": "WHL-USNYC-40HR-160",
+"container_type": "40HR",
+"commodity": "Frozen Fish",
+"currency": "USD",
+"amount": 4300,
+"included_surcharges": [
+"WBS"
+],
+"excluded_surcharges": [],
+"extra_charges": [
+{
+"code": "MTF",
+"label": "Manifest transmission fee",
+"amount": "USD 30/BL"
+}
+],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-06-03",
+"valid_to": "2026-06-30",
+"remarks": null,
+"source_file": "Wan Hai US rates email (Omega) 03-Jun-2026",
+"carrier": {
+"id": "WHL",
+"code": "WHL",
+"name": "Wan Hai Lines",
+"agent": "Omega Shipping Agencies / Abrao Group (Cochin)",
+"color": "#003DA5",
+"schedule_url": "https://www.wanhai.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "USNYC",
+"unlocode": "USNYC",
+"name": "New York",
+"country": "United States",
+"region": "US East Coast"
+}
+},
+{
+"id": "WHL-USORF-40HR-161",
+"container_type": "40HR",
+"commodity": "Frozen Fish",
+"currency": "USD",
+"amount": 4300,
+"included_surcharges": [
+"WBS"
+],
+"excluded_surcharges": [],
+"extra_charges": [
+{
+"code": "MTF",
+"label": "Manifest transmission fee",
+"amount": "USD 30/BL"
+}
+],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-06-03",
+"valid_to": "2026-06-30",
+"remarks": null,
+"source_file": "Wan Hai US rates email (Omega) 03-Jun-2026",
+"carrier": {
+"id": "WHL",
+"code": "WHL",
+"name": "Wan Hai Lines",
+"agent": "Omega Shipping Agencies / Abrao Group (Cochin)",
+"color": "#003DA5",
+"schedule_url": "https://www.wanhai.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "USORF",
+"unlocode": "USORF",
+"name": "Norfolk",
+"country": "United States",
+"region": "US East Coast"
+}
+},
+{
+"id": "WHL-USCHS-40HR-162",
+"container_type": "40HR",
+"commodity": "Frozen Fish",
+"currency": "USD",
+"amount": 4300,
+"included_surcharges": [
+"WBS"
+],
+"excluded_surcharges": [],
+"extra_charges": [
+{
+"code": "MTF",
+"label": "Manifest transmission fee",
+"amount": "USD 30/BL"
+}
+],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-06-03",
+"valid_to": "2026-06-30",
+"remarks": null,
+"source_file": "Wan Hai US rates email (Omega) 03-Jun-2026",
+"carrier": {
+"id": "WHL",
+"code": "WHL",
+"name": "Wan Hai Lines",
+"agent": "Omega Shipping Agencies / Abrao Group (Cochin)",
+"color": "#003DA5",
+"schedule_url": "https://www.wanhai.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "USCHS",
+"unlocode": "USCHS",
+"name": "Charleston",
+"country": "United States",
+"region": "US East Coast"
+}
+},
+{
+"id": "WHL-USSAV-40HR-163",
+"container_type": "40HR",
+"commodity": "Frozen Fish",
+"currency": "USD",
+"amount": 4300,
+"included_surcharges": [
+"WBS"
+],
+"excluded_surcharges": [],
+"extra_charges": [
+{
+"code": "MTF",
+"label": "Manifest transmission fee",
+"amount": "USD 30/BL"
+}
+],
+"additionals": [],
+"service_scope": null,
+"routing": null,
+"ts_port": null,
+"transit_days": null,
+"free_time_note": null,
+"valid_from": "2026-06-03",
+"valid_to": "2026-06-30",
+"remarks": null,
+"source_file": "Wan Hai US rates email (Omega) 03-Jun-2026",
+"carrier": {
+"id": "WHL",
+"code": "WHL",
+"name": "Wan Hai Lines",
+"agent": "Omega Shipping Agencies / Abrao Group (Cochin)",
+"color": "#003DA5",
+"schedule_url": "https://www.wanhai.com"
+},
+"pol": {
+"id": "INCOK",
+"unlocode": "INCOK",
+"name": "Cochin",
+"country": "India",
+"region": "India"
+},
+"pod": {
+"id": "USSAV",
+"unlocode": "USSAV",
+"name": "Savannah",
+"country": "United States",
+"region": "US East Coast"
+}
+}
+]

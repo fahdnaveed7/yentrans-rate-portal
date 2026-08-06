@@ -43,7 +43,7 @@ export function RatesView({ rates }: { rates: Rate[] }) {
   const [region, setRegion] = useState("all");
   const [carrier, setCarrier] = useState("all");
   const [search, setSearch] = useState("");
-  const [validOnly, setValidOnly] = useState(true);
+  const [validOnly, setValidOnly] = useState(false);
   const [sort, setSort] = useState<SortKey>("pod");
   const [asc, setAsc] = useState(true);
 
